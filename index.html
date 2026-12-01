@@ -1,692 +1,1325 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
+<!-- Head Start -->
 <head>
+    <!-- Meta -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow">
+    <title>Qorezen — Applied Enterprise Intelligence</title>
+    <meta name="description" content="Qorezen builds advanced intelligence infrastructure that connects enterprise data, understands complex systems, and orchestrates governed decisions.">
+    <meta name="theme-color" content="#050505">
 
-    <!-- Page Title -->
-    <title>Qorezen: Innovation, Connectivity, and Beyond</title>
-    <meta name="title" content="Qorezen: Innovation, Connectivity, and Beyond">
-    <meta name="description"
-        content="Qorezen - driving transformation with smart solutions, information technology, consulting, seamless networks, and future-ready technology for businesses.">
-    <meta name="keywords"
-        content="supply chain operations, consulting, networks, data analytics, design experiences, applications, vendor management">
+    <!-- Canonical & Social: replace https://www.example.com/ with your domain -->
+    <link rel="canonical" href="https://qorezen.in/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Qorezen">
+    <meta property="og:title" content="Qorezen: Applied Enterprise Intelligence">
+    <meta property="og:description" content="Qorezen builds advanced intelligence infrastructure that connects enterprise data, understands complex systems, and orchestrates governed decisions.">
+    <meta property="og:url" content="https://qorezen.in/">
+    <meta property="og:image" content="https://qorezen.in/assets/images/hero-two.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Qorezen: Applied Enterprise Intelligence">
+    <meta name="twitter:description" content="Qorezen builds advanced intelligence infrastructure that connects enterprise data, understands complex systems, and orchestrates governed decisions.">
+    <meta name="twitter:image" content="https://qorezen.in/assets/images/hero-two.png">
 
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Qorezen",
-  "url": "https://qorezen.in/",
-  "logo": "https://qorezen.in/img/Q%20Web%20Logo%20W.png",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "8779620308",
-    "contactType": "technical support",
-    "areaServed": "IN",
-    "availableLanguage": ["en","Hindi"]
-  },
-  "sameAs": [
-    "https://x.com/qorezen",
-    "https://www.instagram.com/qorezen/",
-    "https://www.linkedin.com/company/qorezen-in/"
-  ]
-}
-</script>
+    <!-- Favicon: SVG for modern browsers, PNG and ICO fallbacks, Apple touch icon for iOS -->
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
+    <!-- Fonts: Inter, Poppins and Intel One Mono are in assets/fonts (declared in the theme CSS) -->
+    <link rel="preload" href="assets/fonts/inter-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
-    <!-- Config -->
-    <link type="text/css" rel="stylesheet" href="css/config.css">
-    <!-- Libraries -->
-    <link type="text/css" rel="stylesheet" href="css/libs.css">
-    <!-- Template Styles -->
-    <link type="text/css" rel="stylesheet" href="css/style.css">
-    <!-- Responsive -->
-    <link type="text/css" rel="stylesheet" href="css/responsive.css">
+    <!-- Vendor CSS (Swiper only on pages with the testimonials slider) -->
+    
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
 
-    <!-- Favicon -->
-    <link rel="icon" href="img/favicon.png" sizes="32x32">
+    <!-- Theme CSS (readable version: assets/css/style.css) -->
+    <link rel="stylesheet" href="assets/css/style.min.css">
+    <!-- Optional section variants: add "variants": true to this include to load their styles (see src/assets/scss/variants.scss) -->
+    
 
-    <meta name="google-site-verification" content="G0SxIU4pODkzYH55vogUHDl1SvJHy9-oJZ2pJo-tywo" />
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WSK5561V4J"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-WSK5561V4J');
-    </script>
-
+    <!-- Page transition: keeps the dark curtain up while a page opened from another page loads -->
+    <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("qran-leaving"))document.documentElement.classList.add("is-entering")}catch(e){}</script>
 
 </head>
+<!-- Head End -->
 
-<body>
-    <script src="/js/shared-layout.js"></script>
 
-    <!-- Header -->
+<body id="top" class="h4-page">
 
-    <div data-include="header"></div>
+    <!-- Skip Link Start -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Skip Link End -->
 
-    <header id="bringer-header" class="is-frosted is-sticky" data-appear="fade-down" data-unload="fade-up">
-        <!-- Desktop Header -->
-        <div class="bringer-header-inner">
-            <!-- Header Logo -->
-            <div class="bringer-header-lp">
-                <a href="/index.html" class="bringer-logo">
-                    <img src="img/Q Web Logo W.png" alt="Qorezen" width="160" height="60">
-                </a>
+    <!-- Page Loader -->
+    <!-- Page Loader Start -->
+<div id="loader" class="loader" role="status">
+    <span class="visually-hidden">Loading</span>
+    <div class="loader-wrapper">
+        <div class="loader-content">
+            <div>
+                <p class="loader-percent" aria-hidden="true"><span id="percent" class="percent">0</span>%</p>
             </div>
-            <!-- Main Menu -->
-            <div class="bringer-header-mp">
-                <nav class="bringer-nav">
-                    <ul class="main-menu" data-stagger-appear="fade-down" data-stagger-delay="75">
-                        <li class="current-menu-parent">
-                            <a href="/index.html">Home</a>
+            <div class="progress-bar" aria-hidden="true">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Page Loader End -->
+
+
+    <!-- Header & Menu -->
+    <!-- Header Start -->
+<!-- Header Bar Start -->
+<header class="header" data-init="true">
+    <div class="container-fluid">
+        <div class="header__bar">
+            <div class="header__row">
+
+                <a href="index.html" class="header__logo" aria-label="Qorezen home"><img src="assets/images/logo/q logo web w.svg" alt="Qorezen" width="150" height="35"></a>
+
+                <div class="header__right">
+                    <a href="contact.html" class="cta cta--light header__cta">
+                        <span>Get in touch</span>
+                        <span class="cta__icon" aria-hidden="true">
+                            <svg viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.0359 3.8754 12.322 2.58932a1.38 1.38 0 0 1 1.9639 0l11.2619 11.2561a1.39 1.39 0 0 1 0 1.9639L14.2859 27.0711a1.38 1.38 0 0 1-1.9639 0l-1.2861-1.286a1.39 1.39 0 0 1 .0232-1.9871l6.9807-6.6505H1.39035A1.39035 1.39035 0 0 1 0 15.7571v-1.8538a1.39035 1.39035 0 0 1 1.39035-1.3903H18.0398l-6.9807-6.65055a1.39 1.39 0 0 1-.0232-1.98705Z" fill="currentColor" />
+                            </svg>
+                        </span>
+                    </a>
+                    <button type="button" class="nav-toggle" data-menu-toggle aria-haspopup="true" aria-expanded="false"
+                        aria-controls="nav-overlay">
+                        <span class="nav-toggle__label">Menu</span>
+                        <span class="nav-toggle__box" aria-hidden="true">
+                            <span class="nav-toggle__line"></span>
+                            <span class="nav-toggle__line"></span>
+                        </span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+<!-- Header Bar End -->
+
+<!-- Full-screen Menu Start -->
+<div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay__bg" data-menu-bg></div>
+    <div class="nav-overlay__inner">
+        <div class="container-fluid">
+
+            <div class="nav-overlay__top">
+                <span class="nav-overlay__brand" aria-hidden="true"><img src="assets/images/logo/q logo web b.svg" alt="Qorezen"></span>
+                <button type="button" class="nav-overlay__close" data-menu-close aria-label="Close menu">
+                    <span class="nav-toggle__label">Close</span>
+                    <span class="nav-overlay__close-box" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true" focusable="false">
+                            <path d="M1 1l14 14M15 1 1 15" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round"></path>
+                        </svg>
+                    </span>
+                </button>
+            </div>
+
+            <div class="nav-overlay__body">
+
+                <nav class="nav-overlay__nav" aria-label="Primary">
+                    <ul class="nav-list">
+
+                        <!-- Menu Item 01 Start -->
+                        <li class="nav-list__item">
+                            <a href="index.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">01</span>
+                                <span class="nav-list__text" data-menu-split><span>Home</span></span>
+                            </a>
                         </li>
-                        <li>
-                            <a href="/who-we-are.html">Who we are</a>
-                        </li>
-                        <li>
-                            <a href="#">Services</a>
-                            <ul class="sub-menu">
-                                <li>
-                                    <a href="/services/applications.html">Applications</a>
-                                </li>
-                                <li>
-                                    <a href="/services/consulting.html">Consulting</a>
-                                </li>
-                                <li>
-                                    <a href="/services/data-analytics.html">Data Analytics</a>
-                                </li>
-                                <li>
-                                    <a href="/services/design-experience.html">Design Experience</a>
-                                </li>
-                                <li>
-                                    <a href="/services/digital-interactions.html">Digital Interactions</a>
-                                </li>
-                                <li>
-                                    <a href="/services/research.html">Research</a>
-                                </li>
-                                <li>
-                                    <a href="/services/sustainability.html">Sustainability</a>
-                                </li>
+                        <!-- Menu Item 01 End -->
+
+                        <!-- Menu Item 02 Start -->
+                        <li class="nav-list__item nav-list__item--dropdown">
+                            <button type="button" class="nav-list__link nav-list__toggle" aria-expanded="false"
+                                aria-controls="nav-submenu-platform">
+                                <span class="nav-list__index">02</span>
+                                <span class="nav-list__text" data-menu-split><span>Platform</span></span>
+                                <svg class="nav-list__chevron" width="16" height="10" viewBox="0 0 16 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                    <path d="M1 1.5 8 8.5l7-7" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+
+                            <ul class="nav-sub" id="nav-submenu-platform">
+                                <li><a href="platform/core.html" data-menu-link>Core</a></li>
+                                <li><a href="platform/connect.html" data-menu-link>Connect</a></li>
+                                <li><a href="platform/context.html" data-menu-link>Context</a></li>
+                                <li><a href="platform/intelligence.html" data-menu-link>Intelligence</a></li>
+                                <li><a href="platform/insight.html" data-menu-link>Insight</a></li>
+                                <li><a href="platform/simulation.html" data-menu-link>Simulation</a></li>
+                                <li><a href="platform/agents.html" data-menu-link>Agents</a></li>
+                                <li><a href="platform/actions.html" data-menu-link>Actions</a></li>
+                                <li><a href="platform/sentinel.html" data-menu-link>Sentinel</a></li>
                             </ul>
                         </li>
-                        <li>
-                            <a href="#">Industries</a>
-                            <ul class="sub-menu">
-                                <li><a href="">Education</a></li>
-                                <li><a href="">E-Commerce</a></li>
-                                <li><a href="">Healthcare</a></li>
-                                <li><a href="">Logistics</a></li>
-                                <li><a href="">Media & Entertainmnet</a></li>
-                                <li><a href="">Manufacturing</a></li>
-                                <li><a href="">Retail & Consumer Goods</a></li>
-                                <li><a href="">Travel</a></li>
+                        <!-- Menu Item 02 End -->
+
+                        <!-- Menu Item 03 Start -->
+                        <li class="nav-list__item nav-list__item--dropdown">
+                            <button type="button" class="nav-list__link nav-list__toggle" aria-expanded="false"
+                                aria-controls="nav-submenu-products">
+                                <span class="nav-list__index">03</span>
+                                <span class="nav-list__text" data-menu-split><span>Products</span></span>
+                                <svg class="nav-list__chevron" width="16" height="10" viewBox="0 0 16 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                    <path d="M1 1.5 8 8.5l7-7" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+
+                            <ul class="nav-sub" id="nav-submenu-products">
+                                <li><a href="products/mirage.html" data-menu-link>Mirage</a></li>
+                                <li><a href="products/nexus.html" data-menu-link>Nexus</a></li>
+                                <li><a href="products/forge.html" data-menu-link>Forge</a></li>
+                                <li><a href="products/atlas.html" data-menu-link>Atlas</a></li>
+                                <li><a href="products/pulse.html" data-menu-link>Pulse</a></li>
                             </ul>
                         </li>
-                        <li>
-                            <a href="https://origingroup.agency/" target="_blank">Origin</a>
+                        <!-- Menu Item 03 End -->
+
+                        <!-- Menu Item 04 Start -->
+                        <li class="nav-list__item">
+                            <a href="/research.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">05</span>
+                                <span class="nav-list__text" data-menu-split><span>Research</span></span>
+                            </a>
                         </li>
-                        <li>
-                            <a href="">Insights</a>
+                        <!-- Menu Item 04 End -->
+
+                        <!-- Menu Item 05 Start -->
+                        <li class="nav-list__item">
+                            <a href="who-we-are.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">05</span>
+                                <span class="nav-list__text" data-menu-split><span>Who We Are</span></span>
+                            </a>
                         </li>
-                        <li>
-                            <a href="/contact-us.html">Contact us</a>
+                        <!-- Menu Item 05 End -->
+
+                        <!-- Menu Item 06 Start -->
+                        <li class="nav-list__item">
+                            <a href="contact.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">06</span>
+                                <span class="nav-list__text" data-menu-split><span>Contact</span></span>
+                            </a>
                         </li>
+                        <!-- Menu Item 06 End -->
+
                     </ul>
                 </nav>
+
+                <!-- Menu Aside Start -->
+                <aside class="nav-overlay__aside" aria-label="Qorezen">
+                    <span class="nav-overlay__aside-mark" aria-hidden="true">qorezen.</span>
+                    <p class="nav-overlay__aside-label">Applied Enterprise Intelligence</p>
+                </aside>
+                <!-- Menu Aside End -->
+
             </div>
-            <!-- Header Button -->
-            <div class="bringer-header-rp">
-                <a href="/contact-us.html" class="bringer-button">Talk to an expert</a>
+
+        </div>
+    </div>
+</div>
+<!-- Full-screen Menu End -->
+<!-- Header End -->
+
+
+    <!-- Main Content Start -->
+    <main id="main">
+
+        <!-- Hero: 3D image ring (variants: home4-hero-zoom.html scroll zoom, home4-hero-collage.html is Home 3, plus -bento, -fan, -show, -type and home4-hero.html) -->
+        <!-- Home 4 Hero (ring) Start -->
+<!-- Main hero of Home 2: a centred headline, lead and buttons, and under them a 3D ring of eight image cards that turns slowly
+     (CSS only) and rises from the bottom edge. Only the cards facing you are drawn. Other heroes: home4-hero-zoom.html (scroll zoom),
+     home4-hero-collage.html (Home 3), -bento, -fan, -show, -type and home4-hero.html. Swap the include in src/index-2.html. -->
+<section class="h4-ring" aria-labelledby="h4-ring-title">
+
+    <span class="h4-ring__glow" aria-hidden="true"></span>
+
+    <div class="container">
+        <div class="h4-ring__copy">
+            <p class="h4-kicker" data-anim="fade-up">Applied Enterprise Intelligence &middot; Qorezen Core</p>
+
+            <h1 class="h4-ring__title" id="h4-ring-title" data-anim="fade-up" data-anim-stagger="0.14" data-anim-target=".h4-line" data-anim-duration="1.1">
+                <span class="h4-line">The intelligence</span>
+                <span class="h4-line">layer for a</span>
+                <span class="h4-line h4-chrome">complex world.</span>
+            </h1>
+
+            <p class="h4-ring__lead" data-anim="fade-up" data-anim-delay="0.25">Connecting enterprise data, modelling live operational context, and orchestrating governed decisions across mission-critical organisations.</p>
+
+            <div class="h4-ring__actions" data-anim="fade-up" data-anim-delay="0.35">
+                <a href="contact.html" class="h4-btn">
+                    <span>Request a briefing</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="platform/core.html" class="h4-btn h4-btn--ghost">Explore Qorezen Core</a>
             </div>
-            <div class="bringer-header-lp">
-                <a href="/index.html" class="bringer-logo">
-                    <img src="img/sv_logo_new.png" alt="Qorezen" width="70" height="70">
+        </div>
+    </div>
+
+    <!-- Ring Start -->
+    <div class="h4-ring__stage" aria-hidden="true" data-anim="fade-up" data-anim-delay="0.5" data-anim-duration="1.4">
+        <div class="h4-ring__tilt">
+            <ul class="h4-ring__spin">
+                <li class="h4-rcard" style="--i: 0"><img src="assets/images/editorial/ed-21.webp" srcset="assets/images/editorial/ed-21-sm.webp 640w, assets/images/editorial/ed-21.webp 1280w, assets/images/editorial/ed-21-xl.webp 1920w" sizes="100vw" alt="" loading="eager" fetchpriority="high"><span>Qorezen Core</span></li>
+                <li class="h4-rcard" style="--i: 1"><img src="assets/images/editorial/ed-22.webp" srcset="assets/images/editorial/ed-22-sm.webp 640w, assets/images/editorial/ed-22.webp 1000w" sizes="100vw" alt="" loading="eager"><span>Connect</span></li>
+                <li class="h4-rcard" style="--i: 2"><img src="assets/images/editorial/ed-20.webp" srcset="assets/images/editorial/ed-20-sm.webp 640w, assets/images/editorial/ed-20.webp 1280w, assets/images/editorial/ed-20-xl.webp 1920w" sizes="100vw" alt="" loading="eager"><span>Context</span></li>
+                <li class="h4-rcard" style="--i: 3"><img src="assets/images/editorial/ed-3.webp" srcset="assets/images/editorial/ed-3-sm.webp 640w, assets/images/editorial/ed-3.webp 1200w" sizes="100vw" alt="" loading="eager"><span>Intelligence</span></li>
+                <li class="h4-rcard" style="--i: 4"><img src="assets/images/editorial/ed-25.webp" srcset="assets/images/editorial/ed-25-sm.webp 640w, assets/images/editorial/ed-25.webp 1200w" sizes="100vw" alt="" loading="eager"><span>Insight</span></li>
+                <li class="h4-rcard" style="--i: 5"><img src="assets/images/editorial/ed-17.webp" srcset="assets/images/editorial/ed-17-sm.webp 640w, assets/images/editorial/ed-17.webp 1000w" sizes="100vw" alt="" loading="eager"><span>Simulation</span></li>
+                <li class="h4-rcard" style="--i: 6"><img src="assets/images/editorial/ed-12.webp" srcset="assets/images/editorial/ed-12-sm.webp 640w, assets/images/editorial/ed-12.webp 1280w, assets/images/editorial/ed-12-xl.webp 1920w" sizes="100vw" alt="" loading="eager"><span>Agents</span></li>
+                <li class="h4-rcard" style="--i: 7"><img src="assets/images/editorial/ed-4.webp" srcset="assets/images/editorial/ed-4-sm.webp 640w, assets/images/editorial/ed-4.webp 1000w" sizes="100vw" alt="" loading="eager"><span>Sentinel</span></li>
+            </ul>
+        </div>
+    </div>
+    <!-- Ring End -->
+
+</section>
+<!-- Home 4 Hero (ring) End -->
+
+
+        <!-- Client logos (trust right under the hero) -->
+        <!-- Home 4 Logos Start -->
+<!-- One rounded glass bar inside the container: a big count on the left, client logos (white) moving on the right -->
+<section class="h4-logos" aria-label="Brands we have worked with">
+    <div class="container">
+        <div class="h4-logos__bar h4-glass" data-anim="fade-up">
+
+            <div class="h4-logos__lead">
+                <p class="h4-logos__count">09<span>+</span></p>
+                <p class="h4-logos__label">Core intelligence modules engineered to work as one governed stack</p>
+            </div>
+
+            <div class="h4-logos__row marquee marquee--left" data-marquee data-marquee-mode="auto" data-marquee-speed="30">
+                <div class="marquee__track">
+                    <div class="marquee__group">
+                        <img src="./assets/images/logo/norun.svg" alt="Aura">
+                        <img src="./assets/images/logo/logo-2.svg" alt="Synthetix">
+                        <img src="./assets/images/logo/logo-3.svg" alt="Kinetic">
+                        <img src="./assets/images/logo/logo-4.svg" alt="Vanguard">
+                        <img src="./assets/images/logo/norun.svg" alt="Aura">
+                        <img src="./assets/images/logo/logo-2.svg" alt="Synthetix">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Home 4 Logos End -->
+
+
+        <!-- Capabilities bar -->
+        <!-- Home 4 Capabilities Start -->
+<!-- One rounded glass bar that overlaps the bottom of the hero: four capabilities in a row, each with a number, a title and one line.
+     (The moving client-logo bar is kept as home4-logos.html: swap the include in src/index-3.html to use it.) -->
+<section class="h4-caps" aria-label="What we do">
+    <div class="container">
+        <ul class="h4-caps__bar h4-glass" data-anim="fade-up">
+
+            <li class="h4-cap">
+                <span class="h4-cap__no" aria-hidden="true">01</span>
+                <h2 class="h4-cap__title">Qorezen Core</h2>
+                <p class="h4-cap__text">Foundational infrastructure unifying enterprise systems, ontology, and decision workflows.</p>
+            </li>
+
+            <li class="h4-cap">
+                <span class="h4-cap__no" aria-hidden="true">02</span>
+                <h2 class="h4-cap__title">Connect &amp; Context</h2>
+                <p class="h4-cap__text">Ingests disconnected ERP, telemetry, and databases into a semantic enterprise graph.</p>
+            </li>
+
+            <li class="h4-cap">
+                <span class="h4-cap__no" aria-hidden="true">03</span>
+                <h2 class="h4-cap__title">Insight &amp; Agents</h2>
+                <p class="h4-cap__text">Predictive analytics, counterfactual simulation, and supervised multi-agent orchestration.</p>
+            </li>
+
+            <li class="h4-cap">
+                <span class="h4-cap__no" aria-hidden="true">04</span>
+                <h2 class="h4-cap__title">Qorezen Sentinel</h2>
+                <p class="h4-cap__text">Zero-trust access control, full data lineage, and auditable write-back governance.</p>
+            </li>
+
+        </ul>
+    </div>
+</section>
+<!-- Home 4 Capabilities End -->
+
+
+        <!-- About (flat paper; variant: home4-statement.html; home4-studio.html is a second studio section) -->
+        <!-- Home 4 Intro Start -->
+<!-- Flat paper section, award style: a huge statement whose words light up on scroll (modules/home4.js [data-h4-lead]) with small photos set inside the
+     sentence; under it a two-column body: text, link and three working principles on the left, a tall studio photo and three counting figures on the right. -->
+<section class="h4-intro h4-sheet h4-sheet--paper h4-sheet--flat h4-light" id="about" aria-labelledby="h4-intro-title">
+    <div class="container">
+
+        <p class="h4-kicker" data-anim="fade-up">About Qorezen</p>
+        <h2 class="h4-intro__title" id="h4-intro-title" data-h4-lead>Intelligence <span class="h4-intro__pic"><img src="assets/images/editorial/ed-28-sm.webp" alt="" width="320" height="220" loading="lazy"></span> infrastructure <span class="h4-intro__pic"><img src="assets/images/editorial/ed-22-sm.webp" alt="" width="320" height="220" loading="lazy"></span> built for <span class="h4-intro__pic"><img src="assets/images/editorial/ed-3-sm.webp" alt="" width="320" height="220" loading="lazy"></span> complex scale.</h2>
+
+        <div class="h4-intro__body">
+
+            <!-- Left: label, text, link and three working principles -->
+            <div class="h4-intro__copy" data-anim="fade-up">
+                <p class="h4-intro__no"><span aria-hidden="true">(01)</span> Who we are</p>
+                <p class="h4-intro__text">Qorezen builds applied enterprise intelligence infrastructure that turns fragmented operational data into a shared semantic ontology and governed operational action.</p>
+                <a href="who-we-are.html" class="h4-btn">
+                    <span>Who we are</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+
+                <ol class="h4-intro__rules">
+                    <li><span aria-hidden="true">01</span><strong>Context before models</strong><p>Every AI model and forecast is grounded in a verified semantic ontology of your operations.</p></li>
+                    <li><span aria-hidden="true">02</span><strong>Closed-loop execution</strong><p>Approved recommendations write back safely to ERP, WMS, and scheduling systems with full auditability.</p></li>
+                    <li><span aria-hidden="true">03</span><strong>Zero-trust by design</strong><p>Row, column, and object-level governance enforced across every human user and autonomous agent.</p></li>
+                </ol>
+            </div>
+
+            <!-- Right: a tall studio photo and three counting figures -->
+            <div class="h4-intro__bento" data-anim="fade-up" data-anim-duration="1.1">
+                <figure class="h4-intro__photo">
+                    <img src="assets/images/editorial/ed-45.webp" srcset="assets/images/editorial/ed-45-sm.webp 640w, assets/images/editorial/ed-45.webp 1280w" sizes="(max-width: 768px) 100vw, 30vw" alt="The studio desk with two monitors, plants and a bright window" loading="lazy">
+                    <figcaption>Qorezen Engineering &middot; Mumbai</figcaption>
+                </figure>
+
+                <ul class="h4-intro__facts" data-anim-stagger="0.1">
+                    <li class="h4-fact h4-fact--dark" data-stat><p class="stat__value"><span data-stat-value data-stat-end="9">9</span><small></small></p><span>Core platform modules</span></li>
+                    <li class="h4-fact h4-fact--white" data-stat><p class="stat__value"><span data-stat-value data-stat-end="5">5</span><small></small></p><span>Industry vertical products</span></li>
+                    <li class="h4-fact h4-fact--accent" data-stat><p class="stat__value"><span data-stat-value data-stat-end="100">100</span><small>%</small></p><span>Auditable data lineage</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Home 4 Intro End -->
+
+
+        <!-- Services (flat dark, stacking cards) -->
+        <!-- Home 4 Services Start -->
+<!-- Dark sheet. Four large cards that stack on top of each other while you scroll (CSS position: sticky, no script). -->
+<section class="h4-services h4-sheet h4-sheet--dark h4-sheet--flat" id="services" aria-labelledby="h4-services-title">
+    <div class="container">
+
+        <!-- Services Head Start -->
+        <div class="h4-head h4-head--split">
+            <div class="h4-head__main">
+                <p class="h4-kicker" data-anim="fade-up">Platform Architecture</p>
+                <h2 class="h4-head__title" id="h4-services-title" data-anim="fade-up">One intelligence <br>infrastructure. Multiple <br><em>enterprise dimensions.</em></h2>
+            </div>
+            <div class="h4-head__side" data-anim="fade-up">
+                <p class="h4-head__lead">Replace fragmented BI dashboards and brittle scripts with a unified platform spanning ingestion, ontology, reasoning, and governed action.</p>
+                <a href="contact.html" class="h4-btn">
+                    <span>Explore the platform</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </a>
             </div>
         </div>
-        <!-- Mobile Header -->
-        <div class="bringer-mobile-header-inner">
-            <a href="./" class="bringer-logo">
-                <img src="img/Q Web Logo W.png" alt="Qorezen Technologies" width="120" height="24">
-            </a>
-            <a href="" class="bringer-mobile-menu-toggler">
-                <i class="bringer-menu-toggler-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </i>
-            </a>
+        <!-- Services Head End -->
+
+        <!-- Services Stack Start -->
+        <ol class="h4-stack">
+
+            <!-- Service 01 Start -->
+            <li class="h4-stack__item" style="--i: 0">
+                <article class="h4-svc">
+                    <div class="h4-svc__body">
+                        <div class="h4-svc__top">
+                            <span class="h4-svc__no" aria-hidden="true">01</span>
+                            <span class="h4-svc__cat">Ingestion &amp; Ontology</span>
+                        </div>
+                        <h3 class="h4-svc__title">Connect &amp; Context</h3>
+                        <p class="h4-svc__text">Resilient batch and streaming ingestion from ERP, MES, POS, and telemetry systems—resolved into a canonical semantic digital twin of your organisation.</p>
+                        <ul class="h4-svc__tags" aria-label="Includes"><li>Connect</li><li>Context</li><li>Lineage</li></ul>
+                        <a href="platform/connect.html" class="h4-svc__link">Explore Connect <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                    <figure class="h4-svc__media">
+                        <img src="assets/images/editorial/ed-6.webp" srcset="assets/images/editorial/ed-6-sm.webp 640w, assets/images/editorial/ed-6.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="A pastel gradient headset product shot on a warm floor" loading="lazy">
+                    </figure>
+                </article>
+            </li>
+            <!-- Service 01 End -->
+
+            <!-- Service 02 Start -->
+            <li class="h4-stack__item" style="--i: 1">
+                <article class="h4-svc">
+                    <div class="h4-svc__body">
+                        <div class="h4-svc__top">
+                            <span class="h4-svc__no" aria-hidden="true">02</span>
+                            <span class="h4-svc__cat">AI &amp; Analytics</span>
+                        </div>
+                        <h3 class="h4-svc__title">Intelligence &amp; Insight</h3>
+                        <p class="h4-svc__text">Ontology-grounded AI reasoning, time-series demand forecasting, and anomaly detection that trace KPI variances back to root-cause operational entities.</p>
+                        <ul class="h4-svc__tags" aria-label="Includes"><li>Intelligence</li><li>Insight</li><li>Forecasting</li></ul>
+                        <a href="platform/intelligence.html" class="h4-svc__link">Explore Intelligence <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                    <figure class="h4-svc__media">
+                        <img src="assets/images/editorial/ed-20.webp" srcset="assets/images/editorial/ed-20-sm.webp 640w, assets/images/editorial/ed-20.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="A pink feathered sculpture glowing on a dark backdrop" loading="lazy">
+                    </figure>
+                </article>
+            </li>
+            <!-- Service 02 End -->
+
+            <!-- Service 03 Start -->
+            <li class="h4-stack__item" style="--i: 2">
+                <article class="h4-svc">
+                    <div class="h4-svc__body">
+                        <div class="h4-svc__top">
+                            <span class="h4-svc__no" aria-hidden="true">03</span>
+                            <span class="h4-svc__cat">Simulation &amp; Agents</span>
+                        </div>
+                        <h3 class="h4-svc__title">Simulation &amp; Agents</h3>
+                        <p class="h4-svc__text">Counterfactual scenario modelling paired with supervised multi-agent orchestration that plans bounded workflows and escalates high-impact choices to operators.</p>
+                        <ul class="h4-svc__tags" aria-label="Includes"><li>Simulation</li><li>Agents</li><li>Human-in-the-Loop</li></ul>
+                        <a href="platform/agents.html" class="h4-svc__link">Explore Agents <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                    <figure class="h4-svc__media">
+                        <img src="assets/images/editorial/ed-8.webp" srcset="assets/images/editorial/ed-8-sm.webp 640w, assets/images/editorial/ed-8.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="A model in a red fur coat and sunglasses against white" loading="lazy">
+                    </figure>
+                </article>
+            </li>
+            <!-- Service 03 End -->
+
+            <!-- Service 04 Start -->
+            <li class="h4-stack__item" style="--i: 3">
+                <article class="h4-svc">
+                    <div class="h4-svc__body">
+                        <div class="h4-svc__top">
+                            <span class="h4-svc__no" aria-hidden="true">04</span>
+                            <span class="h4-svc__cat">Execution &amp; Security</span>
+                        </div>
+                        <h3 class="h4-svc__title">Actions &amp; Sentinel</h3>
+                        <p class="h4-svc__text">Validated write-back directly into source operational tools, protected by fine-grained object-level permissions, data residency, and immutable audit logs.</p>
+                        <ul class="h4-svc__tags" aria-label="Includes"><li>Actions</li><li>Sentinel</li><li>Zero-Trust</li></ul>
+                        <a href="platform/sentinel.html" class="h4-svc__link">Explore Sentinel <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                    <figure class="h4-svc__media">
+                        <img src="assets/images/editorial/ed-9.webp" srcset="assets/images/editorial/ed-9-sm.webp 640w, assets/images/editorial/ed-9.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="Iridescent glass rings catching light on black" loading="lazy">
+                    </figure>
+                </article>
+            </li>
+            <!-- Service 04 End -->
+
+        </ol>
+        <!-- Services Stack End -->
+
+    </div>
+</section>
+<!-- Home 4 Services End -->
+
+
+        <!-- Work list (flat white, cursor photo preview; variant: home4-hs.html pinned sideways row) -->
+        <!-- Home 4 Work list Start -->
+<!-- Flat white section: a big list of projects. On desktop a photo follows the cursor and changes with the row you hover
+     (modules/home4.js [data-h4-list]); on touch screens every row shows a small thumbnail instead. -->
+<section class="h4-list h4-sheet h4-sheet--white h4-sheet--flat h4-light" id="work" aria-labelledby="h4-list-title" data-h4-list>
+    <div class="container">
+
+        <div class="h4-head h4-head--split">
+            <div class="h4-head__main">
+                <p class="h4-kicker" data-anim="fade-up">Intelligence Ecosystem</p>
+                <h2 class="h4-head__title" id="h4-list-title" data-anim="fade-up">Specialised systems <br>built on <em>Qorezen Core.</em></h2>
+            </div>
+            <div class="h4-head__side" data-anim="fade-up">
+                <p class="h4-head__lead">Domain-specific enterprise applications engineered for hospitality, manufacturing, supply chain, healthcare, and cross-functional operations.</p>
+                <a href="platform/core.html" class="h4-btn">
+                    <span>Explore Qorezen Core</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
         </div>
-    </header>
 
-    <!-- Page Main -->
-    <main id="bringer-main">
-        <div class="stg-container">
-            <!-- Hero Section -->
-            <section>
-                <div class="bringer-hero-block bringer-hero-type01">
-                    <!-- Main Line -->
-                    <div class="stg-row stg-bottom-gap-l stg-m-bottom-gap-l">
-                        <div class="stg-col-9 stg-tp-col-8 stg-m-col-12">
-                            <!-- Title -->
-                            <h1 class="bringer-page-title" data-split-appear="fade-up" data-split-unload="fade-up">
-                                Shaping Tomorrow with Innovation Today</h1>
-                        </div>
-                        <div class="stg-col-3 stg-tp-col-4 stg-m-col-12">
-                            <!-- Social Proof -->
-                            <div class="bringer-hero-social-proof">
-                                <div data-stagger-appear="fade-up" data-stagger-delay="100"
-                                    data-stagger-unload="fade-up">
-                                    <img src="img/home/social-proof01.jpg" alt="Client 01">
-                                    <img src="img/home/social-proof02.jpg" alt="Client 02">
-                                    <img src="img/home/social-proof03.jpg" alt="Client 03">
-                                    <a href="">15+</a>
-                                </div>
-                                <p data-appear="fade-up" data-unload="fade-up" data-delay="200">Trusted by 15+ clients
-                                </p>
-                            </div>
-                        </div>
-                    </div><!-- .stg-row -->
+        <ol class="h4-wlist" data-anim="fade-up" data-anim-start="top 88%">
 
-                    <!-- Masked Media Container -->
-                    <div class="bringer-hero-media-wrap bringer-masked-bottom-right bringer-masked-block stg-bottom-gap-l"
-                        data-appear="zoom-out" data-unload="zoom-out">
-                        <!-- Masked Media -->
-                        <div class="bringer-masked-media bringer-masked-media bringer-parallax-media">
-                            <img src="img/home/homehero.png" alt="Unleash Your Creativity">
-                        </div>
-                        <!-- Content -->
-                        <div class="bringer-masked-content at-bottom-right">
-                            <a href="#page01" class="bringer-square-button" data-appear="fade-left">
-                                <span class="bringer-icon bringer-icon-arrow-down"></span>
-                            </a>
-                        </div>
+            <li>
+                <a href="products/mirage.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-21.webp">
+                    <span class="h4-wrow__no">01</span>
+                    <span class="h4-wrow__name">Mirage</span>
+                    <span class="h4-wrow__cat">Hospitality &amp; Restaurant Intelligence</span>
+                    <span class="h4-wrow__year">Core</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-21.webp" srcset="assets/images/editorial/ed-21-sm.webp 640w, assets/images/editorial/ed-21.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="products/nexus.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-17.webp">
+                    <span class="h4-wrow__no">02</span>
+                    <span class="h4-wrow__name">Nexus</span>
+                    <span class="h4-wrow__cat">Enterprise Operations Intelligence</span>
+                    <span class="h4-wrow__year">Core</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-17.webp" srcset="assets/images/editorial/ed-17-sm.webp 640w, assets/images/editorial/ed-17.webp 1000w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="products/forge.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-4.webp">
+                    <span class="h4-wrow__no">03</span>
+                    <span class="h4-wrow__name">Forge</span>
+                    <span class="h4-wrow__cat">Manufacturing &amp; Plant Intelligence</span>
+                    <span class="h4-wrow__year">Core</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-4.webp" srcset="assets/images/editorial/ed-4-sm.webp 640w, assets/images/editorial/ed-4.webp 1000w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="products/atlas.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-20.webp">
+                    <span class="h4-wrow__no">04</span>
+                    <span class="h4-wrow__name">Atlas</span>
+                    <span class="h4-wrow__cat">Supply Chain &amp; Logistics Intelligence</span>
+                    <span class="h4-wrow__year">Core</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-20.webp" srcset="assets/images/editorial/ed-20-sm.webp 640w, assets/images/editorial/ed-20.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="products/pulse.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-2.webp">
+                    <span class="h4-wrow__no">05</span>
+                    <span class="h4-wrow__name">Pulse</span>
+                    <span class="h4-wrow__cat">Healthcare Operations Intelligence</span>
+                    <span class="h4-wrow__year">Core</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-2.webp" srcset="assets/images/editorial/ed-2-sm.webp 640w, assets/images/editorial/ed-2.webp 1000w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+            <li>
+                <a href="platform/core.html" class="h4-wrow" data-h4-row data-img="assets/images/editorial/ed-14.webp">
+                    <span class="h4-wrow__no">06</span>
+                    <span class="h4-wrow__name">Qorezen Core</span>
+                    <span class="h4-wrow__cat">Foundational Intelligence Platform</span>
+                    <span class="h4-wrow__year">2026</span>
+                    <span class="h4-wrow__thumb" aria-hidden="true"><img src="assets/images/editorial/ed-14.webp" srcset="assets/images/editorial/ed-14-sm.webp 640w, assets/images/editorial/ed-14.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy"></span>
+                </a>
+            </li>
+
+        </ol>
+
+    </div>
+
+    <!-- Cursor preview -->
+    <div class="h4-peek" aria-hidden="true" data-h4-peek><img src="assets/images/editorial/ed-21.webp" srcset="assets/images/editorial/ed-21-sm.webp 640w, assets/images/editorial/ed-21.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt=""></div>
+</section>
+<!-- Home 4 Work list End -->
+
+
+        <!-- Showreel band (bright looping clip) -->
+        <div class="h4-reel-pad">
+            <!-- Home 4 Reel Start -->
+<!-- Showreel band under the logo bar. One wide clip (bright city street at sunset) that loops silently while it is on screen and
+     settles from a slight zoom as it scrolls in (modules/home4.js [data-h4-video]; it stays on the poster with reduced motion or
+     data saver). Over it: viewfinder corners, a live tag and timecode, a caption, a glass card of selected projects and a play / pause
+     button. Under it a row of film-style credits. -->
+<section class="h4-reel" aria-label="Showreel">
+    <div class="container">
+
+        <div class="h4-reel__frame" data-anim="fade-up" data-anim-duration="1.2">
+            <video class="h4-reel__video" src="assets/video/showreel-city.mp4" poster="assets/images/editorial/clip-city.webp" muted loop playsinline preload="none" aria-label="A city street at sunset, showreel clip" data-h4-video></video>
+
+            <span class="h4-reel__mark h4-reel__mark--tl" aria-hidden="true"></span>
+            <span class="h4-reel__mark h4-reel__mark--tr" aria-hidden="true"></span>
+            <span class="h4-reel__mark h4-reel__mark--bl" aria-hidden="true"></span>
+            <span class="h4-reel__mark h4-reel__mark--br" aria-hidden="true"></span>
+
+            <p class="h4-reel__tag"><i aria-hidden="true"></i>Qorezen Core &middot; Live Architecture</p>
+            <p class="h4-reel__time" aria-hidden="true"><span data-h4-time>00:00</span> / 00:12</p>
+
+            <div class="h4-reel__foot">
+                <p class="h4-reel__caption">From disconnected operational telemetry <br class="d-none d-md-inline">to governed enterprise decisions.</p>
+
+                <div class="h4-reel__side">
+                    <div class="h4-reel__card h4-glass">
+                        <p class="h4-reel__label">Platform layers</p>
+                        <ul class="h4-reel__thumbs">
+                            <li><a href="platform/connect.html"><img src="assets/images/editorial/ed-21-thumb.webp" alt="Qorezen Connect" width="240" height="240" loading="lazy"></a></li>
+                            <li><a href="platform/context.html"><img src="assets/images/editorial/ed-17-thumb.webp" alt="Qorezen Context" width="240" height="240" loading="lazy"></a></li>
+                            <li><a href="platform/agents.html"><img src="assets/images/editorial/ed-4-thumb.webp" alt="Qorezen Agents" width="240" height="240" loading="lazy"></a></li>
+                            <li><a href="platform/sentinel.html"><img src="assets/images/editorial/ed-2-thumb.webp" alt="Qorezen Sentinel" width="240" height="240" loading="lazy"></a></li>
+                        </ul>
                     </div>
-
-                    <!-- Additional Information Line -->
-                    <div class="stg-row stg-valign-bottom">
-                        <div class="stg-col-3 stg-tp-col-3 stg-m-col-6" data-appear="fade-up" data-delay="200"
-                            data-unload="fade-up">
-                            <div class="bringer-counter bringer-small-counter" data-delay="3000">
-                                <div class="bringer-counter-number">10</div>
-                                <div class="bringer-counter-label">Completed Projects</div>
-                            </div><!-- .bringer-counter -->
-                        </div>
-                        <div class="stg-col-3 stg-tp-col-3 stg-m-col-6" data-appear="fade-up" data-delay="300"
-                            data-unload="fade-up">
-                            <div class="bringer-counter bringer-small-counter" data-delay="3000">
-                                <div class="bringer-counter-number" data-suffix="+">2</div>
-                                <div class="bringer-counter-label">Years of Experience</div>
-                            </div><!-- .bringer-counter -->
-                        </div>
-                        <div class="stg-col-6 stg-tp-col-6 stg-m-col-12 stg-m-top-gap" data-appear="fade-up"
-                            data-delay="400" data-unload="fade-up">
-                            <p class="bringer-large-text">We help creative agencies, designers, and other creative
-                                people showcase their work and connect with clients.</p>
-                        </div>
-                    </div><!-- .stg-row -->
-                </div><!-- .bringer-hero-block -->
-            </section>
-
-            <!-- Section: Steps -->
-            <section class="backlight-top" id="page01">
-                <div class="stg-bottom-gap-l">
-                    <h2 data-appear="fade-up" data-unload="fade-up">4 Steps to Brilliance</h2>
-                </div>
-                <!-- Step 01 Row -->
-                <div class="stg-row stg-bottom-gap stg-valign-middle stg-m-bottom-gap-l" data-unload="fade-left">
-                    <div class="stg-col-3 stg-offset-3 stg-tp-col-6 stg-m-bottom-gap" data-appear="fade-right">
-                        <div class="bringer-parallax-media">
-                            <img class="bringer-lazy" src="img/null.png" data-src="img/home/vision.png" alt="Step 01"
-                                width="960" height="960">
-                        </div>
-                    </div>
-                    <div class="stg-col-6 stg-tp-col-6" data-appear="fade-right" data-delay="100">
-                        <span class="bringer-label">Step 01</span>
-                        <h4>Unleash Your Vision</h4>
-                        <p><span class="bringer-highlight">Begin with an in-depth consultation to align with your goals,
-                                challenges, and long-term vision.</p>
-                        <p><span class="bringer-highlight">Our team collaborates with you to define clear, measurable
-                                outcomes tailored to your needs.</p>
-                    </div>
-                </div>
-                <!-- Step 02 Row -->
-                <div class="stg-row stg-bottom-gap stg-valign-middle stg-tp-row-reverse stg-m-bottom-gap-l"
-                    data-unload="fade-right">
-                    <div class="stg-col-3 stg-tp-col-6 stg-m-bottom-gap" data-appear="fade-left">
-                        <div class="bringer-parallax-media">
-                            <img class="bringer-lazy" src="img/null.png" data-src="img/home/tech.png" alt="Step 02"
-                                width="960" height="960">
-                        </div>
-                    </div>
-                    <div class="stg-col-6 stg-tp-col-6" data-appear="fade-left" data-delay="100">
-                        <span class="bringer-label">Step 02</span>
-                        <h4>Tailor-Made Masterpiece</h4>
-                        <p><span class="bringer-highlight">Develop bespoke IT solutions that integrate cutting-edge
-                                technology with your business processes.</p>
-                        <p><span class="bringer-highlight">Focus on scalability, security, and efficiency to
-                                future-proof your systems.</p>
-                    </div>
-                    <div class="stg-col-3"><!-- Empty Column --></div>
-                </div>
-                <!-- Step 03 Row -->
-                <div class="stg-row stg-bottom-gap stg-valign-middle stg-m-bottom-gap-l" data-unload="fade-left">
-                    <div class="stg-col-3 stg-offset-3 stg-tp-col-6 stg-m-bottom-gap" data-appear="fade-right">
-                        <div class="bringer-parallax-media">
-                            <img class="bringer-lazy" src="img/null.png" data-src="img/home/execution.png" alt="Step 03"
-                                width="960" height="960">
-                        </div>
-                    </div>
-                    <div class="stg-col-6 stg-tp-col-6" data-appear="fade-right" data-delay="100">
-                        <span class="bringer-label">Step 03</span>
-                        <h4>Flawless Execution</h4>
-                        <p><span class="bringer-highlight">Execute a meticulous deployment process, ensuring minimal
-                                disruption to your operations.</p>
-                        <p><span class="bringer-highlight">Provide end-to-end support during the transition, including
-                                training for your team.</p>
-                    </div>
-                </div>
-                <!-- Step 04 Row -->
-                <div class="stg-row stg-valign-middle stg-tp-row-reverse" data-unload="fade-right">
-                    <div class="stg-col-3 stg-tp-col-6 stg-m-bottom-gap" data-appear="fade-left">
-                        <div class="bringer-parallax-media">
-                            <img class="bringer-lazy" src="img/null.png" data-src="img/home/launch.png" alt="Step 04"
-                                width="960" height="960">
-                        </div>
-                    </div>
-                    <div class="stg-col-6 stg-tp-col-6" data-appear="fade-left" data-delay="100">
-                        <span class="bringer-label">Step 04</span>
-                        <h4>Launch &amp; Beyond</h4>
-                        <p><span class="bringer-highlight">Offer continuous innovation with regular updates, performance
-                                tracking, and insights-driven improvements.</p>
-                        <p><span class="bringer-highlight">Stay ahead in the digital landscape with Qorezen Technologies
-                                as your trusted partner for growth.</p>
-                    </div>
-                    <div class="stg-col-3"><!-- Empty Column --></div>
-                </div>
-            </section>
-
-            <!-- Section: About Us -->
-            <section class="backlight-bottom divider-top">
-                <div class="stg-row stg-large-gap stg-valign-middle stg-tp-column-reverse">
-                    <div class="stg-col-6" data-appear="fade-right" data-unload="fade-left">
-                        <h3>Sustainability and it's importance at Qorezen</h3>
-                        <p class="bringer-large-text">Sustainable IT, or 'green IT,' means using technology in a way
-                            that doesn't harm the environment. It covers everything from making tech products to how we
-                            use and get rid of them.</p>
-                        <p>At Qorezen, we are committed to making a positive impact on the environment through
-                            sustainable IT practices. This means we carefully manage and use our IT assets to minimise
-                            our carbon footprint and promote eco-friendliness.</p>
-                        <div class="align-right">
-                            <a href="" class="bringer-arrow-link">Learn More</a>
-                        </div>
-                    </div>
-                    <div class="stg-col-6 stg-tp-bottom-gap-l stg-m-bottom-gap" data-unload="fade-right"
-                        data-appear="fade-left">
-                        <div class="bringer-parallax-media">
-                            <img class="bringer-lazy" src="img/home/sustain.png" data-src="img/home/sustain.png"
-                                alt="Sustainability" width="960" height="960">
-                        </div>
-                    </div>
-                </div><!-- .stg-row -->
-            </section>
-
-            <!-- Section: Portfolio Carousel -->
-            <section>
-                <!-- Section Title -->
-                <div class="stg-row bringer-section-title">
-                    <div class="stg-col-8 stg-offset-2">
-                        <div class="align-center">
-                            <h2 data-appear="fade-up" data-unload="fade-up">Select your industry</h2>
-                        </div>
-                    </div>
-                </div>
-                <!-- Portfolio Carousel -->
-                <div class="swiper bringer-carousel stg-bottom-gap-l" data-appear="fade-up" data-delay="200"
-                    data-unload="fade-up" data-tp-centered="0">
-                    <div class="swiper-wrapper">
-                        <!-- Card Item 01 -->
-                        <div class="bringer-block bringer-portfolio-card swiper-slide">
-                            <div class="bringer-portfolio-card-image">
-                                <img class="bringer-lazy" src="img/null.png" data-src="img/industries/education.png"
-                                    alt="" width="1200" height="1200">
-                            </div>
-                            <div class="bringer-portfolio-card-footer">
-                                <div class="bringer-portfolio-card-title">
-                                    <span class="bringer-meta">01</span>
-                                    <h6>Education</h6>
-                                </div>
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href=""></a>
-                        </div><!-- .bringer-portfolio-card -->
-
-                        <!-- Card Item 02 -->
-                        <div class="bringer-block bringer-portfolio-card swiper-slide">
-                            <div class="bringer-portfolio-card-image">
-                                <img class="bringer-lazy" src="img/null.png" data-src="img/industries/healthcare.png"
-                                    alt="" width="1200" height="1200">
-                            </div>
-                            <div class="bringer-portfolio-card-footer">
-                                <div class="bringer-portfolio-card-title">
-                                    <span class="bringer-meta">02</span>
-                                    <h6>Healthcare</h6>
-                                </div>
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href=""></a>
-                        </div><!-- .bringer-portfolio-card -->
-
-                        <!-- Card Item 03 -->
-                        <div class="bringer-block bringer-portfolio-card swiper-slide">
-                            <div class="bringer-portfolio-card-image">
-                                <img class="bringer-lazy" src="img/null.png" data-src="img/industries/logistics.png"
-                                    alt="" width="1200" height="1200">
-                            </div>
-                            <div class="bringer-portfolio-card-footer">
-                                <div class="bringer-portfolio-card-title">
-                                    <span class="bringer-meta">03</span>
-                                    <h6>Logistics</h6>
-                                </div>
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href=""></a>
-                        </div><!-- .bringer-portfolio-card -->
-
-                        <!-- Card Item 04 -->
-                        <div class="bringer-block bringer-portfolio-card swiper-slide">
-                            <div class="bringer-portfolio-card-image">
-                                <img class="bringer-lazy" src="img/null.png" data-src="img/industries/manufacturing.png"
-                                    alt="" width="1200" height="1200">
-                            </div>
-                            <div class="bringer-portfolio-card-footer">
-                                <div class="bringer-portfolio-card-title">
-                                    <span class="bringer-meta">04</span>
-                                    <h6>Manufacturing</h6>
-                                </div>
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href=""></a>
-                        </div><!-- .bringer-portfolio-card -->
-
-                        <!-- Card Item 05 -->
-                        <div class="bringer-block bringer-portfolio-card swiper-slide">
-                            <div class="bringer-portfolio-card-image">
-                                <img class="bringer-lazy" src="img/null.png" data-src="img/industries/travel.png" alt=""
-                                    width="1200" height="1200">
-                            </div>
-                            <div class="bringer-portfolio-card-footer">
-                                <div class="bringer-portfolio-card-title">
-                                    <span class="bringer-meta">05</span>
-                                    <h6>Travel</h6>
-                                </div>
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href=""></a>
-                        </div><!-- .bringer-portfolio-card -->
-                    </div>
-                    <!-- Pagination -->
-                    <div class="swiper-pagination bringer-dots"></div>
-                </div><!-- .bringer-portfolio-carousel -->
-            </section>
-
-            <!-- Section: Our Services -->
-            <section class="backlight-top">
-                <!-- Section Title -->
-                <div class="stg-row bringer-section-title">
-                    <div class="stg-col-8 stg-offset-2">
-                        <div class="align-center">
-                            <h2 data-appear="fade-up" data-unload="fade-up">Our Services</h2>
-                            <p class="bringer-large-text" data-appear="fade-up" data-unload="fade-up" data-delay="100">
-                                We offer a wide range of creative services to help businesses of all sizes achieve their
-                                goals.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Services List -->
-                <div class="bringer-detailed-list-wrap" data-appear="fade-up" data-unload="fade-up" data-delay="200">
-                    <ul class="bringer-detailed-list">
-                        <li>
-                            <div class="bringer-detailed-list-title">
-                                <h4>Applications<span class="bringer-accent">.</span></h4>
-                            </div>
-                            <div class="bringer-detailed-list-description">
-                                <p>Transform your ideas into powerful applications with our end-to-end development
-                                    expertise. From intuitive design to seamless deployment, we craft solutions that
-                                    drive business efficiency and user engagement. Empower your growth with scalable,
-                                    secure, and future-ready applications.</p>
-                            </div>
-                            <div class="bringer-detailed-list-button">
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href="/services/applications.html"></a>
-                        </li>
-                        <li>
-                            <div class="bringer-detailed-list-title">
-                                <h4>Consulting<span class="bringer-accent">.</span></h4>
-                            </div>
-                            <div class="bringer-detailed-list-description">
-                                <p>Our consulting services bridge the gap between vision and execution. We deliver
-                                    expert strategies tailored to your business, enabling seamless digital
-                                    transformation. Partner with us to unlock innovation and drive sustainable growth.
-                                </p>
-                            </div>
-                            <div class="bringer-detailed-list-button">
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href="/services/consulting.html"></a>
-                        </li>
-                        <li>
-                            <div class="bringer-detailed-list-title">
-                                <h4>Data Analytics<span class="bringer-accent">.</span></h4>
-                            </div>
-                            <div class="bringer-detailed-list-description">
-                                <p>Unlock the power of your data with Qorezen's Data Analytics services. From actionable
-                                    insights to predictive solutions, we transform raw data into strategic growth
-                                    opportunities. Empower your business to make smarter, faster, and data-driven
-                                    decisions.</p>
-                            </div>
-                            <div class="bringer-detailed-list-button">
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href="/services/data-analytics.html"></a>
-                        </li>
-                        <li>
-                            <div class="bringer-detailed-list-title">
-                                <h4>Design Experience<span class="bringer-accent">.</span></h4>
-                            </div>
-                            <div class="bringer-detailed-list-description">
-                                <p>We craft exceptional design experiences that blend creativity with functionality to
-                                    elevate your brand. Our team specializes in user-centric designs, ensuring seamless
-                                    interfaces and impactful visuals. From concept to execution, we create tailored
-                                    solutions that resonate with your audience.</p>
-                            </div>
-                            <div class="bringer-detailed-list-button">
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href="/services/design-experience.html"></a>
-                        </li>
-                        <li>
-                            <div class="bringer-detailed-list-title">
-                                <h4>Sustainability<span class="bringer-accent">.</span></h4>
-                            </div>
-                            <div class="bringer-detailed-list-description">
-                                <p>Qorezen’s Sustainability Services empower businesses to adopt eco-friendly practices
-                                    and achieve long-term growth. We offer tailored strategies to reduce carbon
-                                    footprints, optimize resources, and enhance operational efficiency. Our innovative
-                                    solutions integrate sustainable technologies while aligning with global
-                                    environmental standards.</p>
-                            </div>
-                            <div class="bringer-detailed-list-button">
-                                <span class="bringer-icon bringer-icon-explore"></span>
-                            </div>
-                            <a href="/services/sustainability.html"></a>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-
-            <!-- Section: CTA -->
-            <section data-padding="bottom">
-                <div class="bringer-masked-cta bringer-masked-block" data-unload="fade-down">
-                    <form method="post" data-fill-error="Please, fill out the form."
-                        class="bringer-contact-form is-short bringer-masked-media" data-appear="fade-up">
-                        <div class="bringer-form-content bringer-cta-form">
-                            <div class="bringer-cta-form-content" data-appear="fade-up" data-delay="100">
-                                <div class="bringer-cta-title">Ready to set your Brand ablaze?</div>
-                                <input type="email" id="subscribe_email" name="subscribe_email"
-                                    placeholder="email@example.com" required>
-                            </div>
-                            <div class="bringer-cta-form-button" data-appear="fade-up" data-delay="200">
-                                <button type="submit">
-                                    <span class="bringer-icon bringer-icon-arrow-submit"></span>
-                                </button>
-                            </div>
-                            <div class="bringer-contact-form__response"></div>
-                        </div>
-                        <span class="bringer-form-spinner"></span>
-                    </form>
-                    <div class="bringer-masked-cta-content bringer-masked-content at-top-right">
-                        <p class="bringer-large-text" data-appear="fade-down">Let's craft a visual identity that ignites
-                            passion and loyalty. ✨</p>
-                    </div>
-                </div>
-            </section>
-        </div><!-- .stg-container -->
-
-        <!-- Footer -->
-
-        <div data-include="footer"></div>
-
-        <footer id="bringer-footer" data-appear="fade-up" data-unload="fade-down">
-            <!-- Footer Widgets Area -->
-            <div class="bringer-footer-widgets">
-                <div class="stg-container">
-                    <div class="stg-row" data-stagger-appear="fade-left" data-stagger-delay="100">
-                        <div class="stg-col-5 stg-tp-col-12 stg-tp-bottom-gap-l">
-                            <div class="bringer-info-widget">
-                                <a href="/index.html" class="bringer-logo footer-logo">
-                                    <img src="img/Q Web Logo W.png" alt="bringer." width="160" height="60">
-                                </a>
-                                <div class="bringer-info-description">We believe in shaping the future by driving
-                                    innovation and excellence across multiple industries.</div>
-                                <span class="bringer-label">Follow us:</span>
-                                <ul class="bringer-socials-list" data-stagger-appear="fade-up" data-stagger-delay="75">
-                                    <li>
-                                        <a href="https://www.instagram.com/qorezen/" target="_blank"
-                                            class="bringer-socials-instagram">
-                                            <i></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a href="https://x.com/qorezen" target="_blank" class="bringer-socials-x">
-                                            <i></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a href="https://www.linkedin.com/company/qorezen-in/" target="_blank"
-                                            class="bringer-socials-linkedin">
-                                            <i></i>
-                                        </a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="stg-col-2 stg-offset-1 stg-tp-col-4 stg-m-col-4">
-                            <div class="bringer-widget">
-                                <h6>Services</h6>
-                                <div class="bringer-menu-widget">
-                                    <ul>
-                                        <li><a href="/services/applications.html">Applications</a></li>
-                                        <li><a href="/services/consulting.html">Consulting</a></li>
-                                        <li><a href="/services/data-analytics.html">Data Analytics</a></li>
-                                        <li><a href="/services/design-experience.html">Design Experience</a></li>
-                                        <li><a href="/services/digital-interactions.html">Digital Interactions</a></li>
-                                        <li><a href="/services/research.html">Research</a></li>
-                                        <li><a href="/services/sustainability.html">Sustainability</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="stg-col-2 stg-tp-col-4 stg-m-col-4">
-                            <div class="bringer-widget">
-                                <h6>Industries</h6>
-                                <div class="bringer-menu-widget">
-                                    <ul>
-                                        <li><a href="">Education</a></li>
-                                        <li><a href="">E-Commerce</a></li>
-                                        <li><a href="">Healthcare</a></li>
-                                        <li><a href="">Logistics</a></li>
-                                        <li><a href="">Media & Entertainmnet</a></li>
-                                        <li><a href="">Manufacturing</a></li>
-                                        <li><a href="">Retail & Consumer Goods</a></li>
-                                        <li><a href="">Travel</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="stg-col-2 stg-tp-col-4 stg-m-col-4">
-                            <div class="bringer-widget">
-                                <h6>Company</h6>
-                                <div class="bringer-menu-widget">
-                                    <ul>
-                                        <li><a href="/who-we-are.html">Who we are</a></li>
-                                        <li><a href="/origin.html">Origin</a></li>
-                                        <li><a href="">Insights</a></li>
-                                        <li><a href="/contact-us.html">Contact us</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- .stg-row -->
-                </div><!-- .stg-container -->
-            </div>
-
-
-
-            <!-- Footer Copyright Line -->
-            <div class="bringer-footer-line stg-container">
-                <div class="align-center">
-                    Copyright &copy; Qorezen Corporation 2026. All Rights Reserved.
+                    <button type="button" class="h4-reel__toggle" data-h4-video-toggle aria-label="Play video">
+                        <svg class="h4-reel__play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+                        <svg class="h4-reel__pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg>
+                    </button>
                 </div>
             </div>
-            <div class="bringer-footer-line stg-container">
-                <div class="align-center">
-                    <a href="https://supervillain.in/" target="_blank" class="bringer-logo footer-logo">
-                        <img src="img/SVB Logo.png" alt="bringer." width="200" height="60">
+        </div>
+
+        <dl class="h4-reel__credits" data-anim="fade-up" data-anim-stagger="0.08" data-anim-target="div">
+            <div><dt>Architecture</dt><dd>Qorezen Core</dd></div>
+            <div><dt>Capabilities</dt><dd>Ontology, AI, Simulation, Agents</dd></div>
+            <div><dt>Deployment</dt><dd>Private Cloud, Hybrid &amp; On-Prem</dd></div>
+            <div><dt>Governance</dt><dd>Zero-Trust Sentinel Layer</dd></div>
+        </dl>
+
+    </div>
+</section>
+<!-- Home 4 Reel End -->
+
+        </div>
+
+        <!-- One case in numbers (flat white) -->
+        <!-- Home 4 Result Start -->
+<!-- Flat white section: one case told through its numbers. Left: a big photo with a glass card (project, year) and a
+     round badge. Right: heading, a line of text and three metric rows, each with a large counting figure, a label and a
+     thin bar that fills on scroll (modules/stats.js counts, modules/home4.js [data-h4-bar] fills), then a link. -->
+<section class="h4-result h4-sheet h4-sheet--white h4-sheet--flat h4-light" id="results" aria-labelledby="h4-result-title">
+    <div class="container">
+        <div class="h4-result__layout">
+
+            <!-- Photo -->
+            <div class="h4-result__media" data-anim="fade-up" data-anim-duration="1.2">
+                <figure class="h4-result__photo">
+                    <img src="assets/images/editorial/ed-1.webp" srcset="assets/images/editorial/ed-1-sm.webp 640w, assets/images/editorial/ed-1.webp 1000w" sizes="(max-width: 768px) 100vw, 50vw" alt="A glass loop in soft blue and lilac" loading="lazy">
+                </figure>
+                <div class="h4-result__card h4-glass" data-spotlight>
+                    <span>Reference Architecture</span>
+                    <strong>Qorezen Core</strong>
+                    <small>Demand &amp; Inventory Forecasting &middot; 2026</small>
+                </div>
+            </div>
+
+            <!-- Copy and metrics -->
+            <div class="h4-result__copy">
+                <p class="h4-kicker" data-anim="fade-up">Operational Impact</p>
+                <h2 class="h4-result__title" id="h4-result-title" data-anim="fade-up">Data is the start. <br>Make it <em>decisive.</em></h2>
+                <p class="h4-result__text" data-anim="fade-up">When enterprises unify ERP, telemetry, and scheduling inside Qorezen Context, predictive signals translate directly into measurable operational gains:</p>
+
+                <ul class="h4-metrics">
+                    <li class="h4-metric" data-stat>
+                        <p class="stat__value"><span data-stat-value data-stat-end="42">42</span><small>%</small></p>
+                        <div class="h4-metric__info">
+                            <span>Faster root-cause exception resolution across sites</span>
+                            <i class="h4-metric__bar"><b data-h4-bar></b></i>
+                        </div>
+                    </li>
+                    <li class="h4-metric" data-stat>
+                        <p class="stat__value"><span data-stat-value data-stat-end="28">28</span><small>%</small></p>
+                        <div class="h4-metric__info">
+                            <span>Reduction in stockouts and perishable waste</span>
+                            <i class="h4-metric__bar" style="--fill: 0.68"><b data-h4-bar></b></i>
+                        </div>
+                    </li>
+                    <li class="h4-metric" data-stat>
+                        <p class="stat__value"><span data-stat-value data-stat-end="100">100</span><small>%</small></p>
+                        <div class="h4-metric__info">
+                            <span>Auditable lineage across every AI inference and write-back</span>
+                            <i class="h4-metric__bar" style="--fill: 0.41"><b data-h4-bar></b></i>
+                        </div>
+                    </li>
+                </ul>
+
+                <a href="platform/insight.html" class="h4-btn" data-anim="fade-up">
+                    <span>Explore Qorezen Insight</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Home 4 Result End -->
+
+
+        <!-- Two lanes -->
+        <!-- Home 4 Lanes Start -->
+<!-- Dark sheet. Two ways to work with us as a versus pair: a dark card and a white card joined by an "or" badge. -->
+<section class="h4-lanes h4-sheet h4-sheet--dark h4-sheet--flat" id="lanes" aria-labelledby="h4-lanes-title">
+    <div class="container">
+
+        <!-- Lanes Head Start -->
+        <div class="h4-head h4-head--center">
+            <p class="h4-kicker" data-anim="fade-up">Engagement Models</p>
+            <h2 class="h4-head__title" id="h4-lanes-title" data-anim="fade-up">Start with a pilot. <br>Scale to the enterprise. <br><em>Always governed.</em></h2>
+            <p class="h4-head__lead" data-anim="fade-up">Every deployment connects directly to your existing systems without disrupting production workloads.</p>
+        </div>
+        <!-- Lanes Head End -->
+
+        <div class="h4-lanes__pair" data-anim="fade-up" data-anim-stagger="0.15" data-anim-target=".h4-lane" data-anim-start="top 85%">
+
+            <article class="h4-lane h4-lane--dark">
+                <div class="h4-lane__top">
+                    <p class="h4-lane__tag">Track 01</p>
+                    
+                </div>
+                <p class="h4-lane__num"><span class="visually-hidden">4&ndash;8 weeks</span><span aria-hidden="true">4&ndash;8</span><small aria-hidden="true">weeks</small></p>
+                <h3 class="h4-lane__title">Architecture Pilot</h3>
+                <p class="h4-lane__intro">Focused operational scoping. Connect core data sources, model a targeted vertical ontology, and validate predictive impact on live workflows.</p>
+                <ul class="h4-lane__list"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live ERP, POS, or telemetry ingestion via Qorezen Connect</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Canonical domain ontology built in Qorezen Context</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Scoped KPI benchmarks and counterfactual simulation</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Full security review under Qorezen Sentinel</span></li></ul>
+                <a href="contact.html" class="h4-btn h4-btn--ghost"><span>Scope a Pilot</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </article>
+
+            <span class="h4-lanes__or" aria-hidden="true">or</span>
+
+            <article class="h4-lane h4-lane--light">
+                <div class="h4-lane__top">
+                    <p class="h4-lane__tag">Track 02</p>
+                    <span class="h4-lane__flag">Enterprise Scale</span>
+                </div>
+                <p class="h4-lane__num"><span class="visually-hidden">Multi-Site</span><span aria-hidden="true">Full</span><small aria-hidden="true">rollout</small></p>
+                <h3 class="h4-lane__title">Enterprise Platform</h3>
+                <p class="h4-lane__intro">Full Qorezen Core deployment across departments, plants, or regional units with supervised multi-agent orchestration and closed-loop write-back.</p>
+                <ul class="h4-lane__list"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Organisation-wide semantic digital twin and lineage</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Private cloud, hybrid, or on-premise AI reasoning models</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Supervised multi-agent workflows with human approval gates</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dedicated systems engineering and governance support</span></li></ul>
+                <a href="contact.html" class="h4-btn"><span>Schedule Architecture Review</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </article>
+
+        </div>
+    </div>
+</section>
+<!-- Home 4 Lanes End -->
+
+
+        <!-- The people (flat stone, expanding portraits) -->
+        <!-- Home 4 Crew Start -->
+<!-- Stone sheet. Five portrait panels side by side: hovering, focusing or tapping one opens it wide and shows the name,
+     role and a line about what they do (modules/panels.js). On phones the panels are simple stacked cards. -->
+<section class="h4-crew h4-sheet h4-sheet--stone h4-sheet--flat h4-light" id="crew" aria-labelledby="h4-crew-title">
+    <div class="container">
+
+        <!-- Crew Head Start -->
+        <div class="h4-head h4-head--split">
+            <div class="h4-head__main">
+                <p class="h4-kicker" data-anim="fade-up">Technology Divisions</p>
+                <h2 class="h4-head__title" id="h4-crew-title" data-anim="fade-up">Engineering teams <br>behind <em>Qorezen Core.</em></h2>
+            </div>
+            <div class="h4-head__side" data-anim="fade-up">
+                <p class="h4-head__lead">Qorezen unites systems engineers, ontology architects, and applied AI researchers to build dependable intelligence infrastructure.</p>
+                <a href="who-we-are.html" class="h4-btn h4-btn--ghost">
+                    <span>About Qorezen</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+        <!-- Crew Head End -->
+
+        <!-- Crew Panels Start -->
+        <ul class="h4-people" data-panels data-anim="fade-up" data-anim-start="top 88%">
+
+            <li class="h4-person is-active" data-panel tabindex="0">
+                <img src="assets/images/editorial/ed-26.webp" srcset="assets/images/editorial/ed-26-sm.webp 640w, assets/images/editorial/ed-26.webp 1000w" sizes="(max-width: 991px) 100vw, 640px" alt="Systems Engineering Division" loading="lazy">
+                <div class="h4-person__info">
+                    <span class="h4-person__no" aria-hidden="true">01</span>
+                    <h3 class="h4-person__name">Systems Engineering</h3>
+                    <p class="h4-person__role">Qorezen Connect &amp; Actions</p>
+                    <p class="h4-person__text">Builds resilient ingestion pipelines and transactional write-back connectors.</p>
+                </div>
+            </li>
+
+            <li class="h4-person" data-panel tabindex="0">
+                <img src="assets/images/editorial/ed-31.webp" srcset="assets/images/editorial/ed-31-sm.webp 640w, assets/images/editorial/ed-31.webp 1000w" sizes="(max-width: 991px) 100vw, 640px" alt="Ontology Architecture Division" loading="lazy">
+                <div class="h4-person__info">
+                    <span class="h4-person__no" aria-hidden="true">02</span>
+                    <h3 class="h4-person__name">Ontology Architecture</h3>
+                    <p class="h4-person__role">Qorezen Context</p>
+                    <p class="h4-person__text">Designs temporal semantic graphs and canonical entity resolution frameworks.</p>
+                </div>
+            </li>
+
+            <li class="h4-person" data-panel tabindex="0">
+                <img src="assets/images/editorial/ed-8.webp" srcset="assets/images/editorial/ed-8-sm.webp 640w, assets/images/editorial/ed-8.webp 1280w" sizes="(max-width: 991px) 100vw, 640px" alt="Applied AI Research Division" loading="lazy">
+                <div class="h4-person__info">
+                    <span class="h4-person__no" aria-hidden="true">03</span>
+                    <h3 class="h4-person__name">Applied AI Research</h3>
+                    <p class="h4-person__role">Qorezen Intelligence &amp; Simulation</p>
+                    <p class="h4-person__text">Grounds reasoning models and counterfactual decision science in live state.</p>
+                </div>
+            </li>
+
+            <li class="h4-person" data-panel tabindex="0">
+                <img src="assets/images/editorial/ed-49.webp" srcset="assets/images/editorial/ed-49-sm.webp 640w, assets/images/editorial/ed-49.webp 1400w" sizes="(max-width: 991px) 100vw, 640px" alt="Agent Orchestration Division" style="object-position: 78% 40%" loading="lazy">
+                <div class="h4-person__info">
+                    <span class="h4-person__no" aria-hidden="true">04</span>
+                    <h3 class="h4-person__name">Agent Systems</h3>
+                    <p class="h4-person__role">Qorezen Agents</p>
+                    <p class="h4-person__text">Engineers supervised multi-agent workflows with explicit human approval gates.</p>
+                </div>
+            </li>
+
+            <li class="h4-person" data-panel tabindex="0">
+                <img src="assets/images/editorial/ed-28.webp" srcset="assets/images/editorial/ed-28-sm.webp 640w, assets/images/editorial/ed-28.webp 1000w" sizes="(max-width: 991px) 100vw, 640px" alt="Security and Governance Division" loading="lazy">
+                <div class="h4-person__info">
+                    <span class="h4-person__no" aria-hidden="true">05</span>
+                    <h3 class="h4-person__name">Security &amp; Governance</h3>
+                    <p class="h4-person__role">Qorezen Sentinel</p>
+                    <p class="h4-person__text">Enforces zero-trust access control, data residency, and immutable audit trails.</p>
+                </div>
+            </li>
+
+        </ul>
+        <!-- Crew Panels End -->
+
+    </div>
+</section>
+<!-- Home 4 Crew End -->
+
+
+        <!-- Awards (flat dark, plaques) -->
+        <!-- Home 4 Awards Start -->
+<!-- Dark sheet: a sticky big count and text on the left, six award plaques in a grid on the right (a medal, the year, the
+     award, the project and the jury). The award names are placeholders. -->
+<section class="h4-awards h4-sheet h4-sheet--dark h4-sheet--flat" id="awards" aria-labelledby="h4-awards-title">
+    <div class="container">
+        <div class="h4-awards__layout">
+
+            <!-- Awards Intro Start -->
+            <div class="h4-awards__intro">
+                <p class="h4-kicker" data-anim="fade-up">Research Pillars</p>
+                <p class="h4-awards__count" data-anim="fade-up"><span class="visually-hidden">6 core pillars</span><span aria-hidden="true">06</span><small aria-hidden="true"></small></p>
+                <h2 class="h4-awards__title" id="h4-awards-title" data-anim="fade-up">Architectural foundations, <em>engineered for reliability.</em></h2>
+                <p class="h4-awards__lead" data-anim="fade-up">Our internal research areas directly inform the engineering of Qorezen Core and every vertical product we ship.</p>
+                <a href="research.html" class="h4-btn h4-btn--ghost" data-anim="fade-up">
+                    <span>Explore Qorezen Research</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+            <!-- Awards Intro End -->
+
+            <!-- Plaques Start -->
+            <ul class="h4-plaques" data-anim="fade-up" data-anim-stagger="0.1" data-anim-target=".h4-plaque" data-anim-start="top 88%">
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">01</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Ontology Grounding</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Context</strong> &middot; Semantic graphs</p>
+                    <p class="h4-plaque__jury">Eliminates hallucinated operational metrics</p>
+                </li>
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">02</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Temporal Lineage</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Connect</strong> &middot; State tracking</p>
+                    <p class="h4-plaque__jury">Full source-to-decision auditability</p>
+                </li>
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">03</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Counterfactual Sim</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Simulation</strong> &middot; Scenario engine</p>
+                    <p class="h4-plaque__jury">Stress-test supply &amp; capacity trade-offs</p>
+                </li>
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">04</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Supervised Agents</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Agents</strong> &middot; Bounded autonomy</p>
+                    <p class="h4-plaque__jury">Strict tool scopes &amp; escalation policies</p>
+                </li>
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">05</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Closed-Loop Actions</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Actions</strong> &middot; Validated write-back</p>
+                    <p class="h4-plaque__jury">Multi-tier approvals &amp; rollback safety</p>
+                </li>
+
+                <li class="h4-plaque h4-glass" data-spotlight>
+                    <div class="h4-plaque__top">
+                        <span class="h4-plaque__medal"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><path d="M24 14l2.8 7.2H34l-6 4.6 2.3 7.4L24 28.9l-6.3 4.3 2.3-7.4-6-4.6h7.2L24 14z" fill="currentColor"/></svg></span>
+                        <span class="h4-plaque__year">06</span>
+                    </div>
+                    <h3 class="h4-plaque__name">Zero-Trust Sentinel</h3>
+                    <p class="h4-plaque__meta"><strong>Qorezen Sentinel</strong> &middot; Object permissions</p>
+                    <p class="h4-plaque__jury">Private cloud, hybrid &amp; on-prem isolation</p>
+                </li>
+
+            </ul>
+            <!-- Plaques End -->
+
+        </div>
+    </div>
+</section>
+<!-- Home 4 Awards End -->
+
+
+        <!-- Process (flat stone) -->
+        <!-- Home 4 Process Start -->
+<!-- Stone-coloured flat section. A split head and four columns; a black line draws across the top while you scroll (modules/home4.js). -->
+<section class="h4-process h4-sheet h4-sheet--stone h4-sheet--flat h4-light" id="process" aria-labelledby="h4-process-title">
+    <div class="container">
+
+        <!-- Process Head Start -->
+        <div class="h4-head h4-head--split">
+            <div class="h4-head__main">
+                <p class="h4-kicker" data-anim="fade-up">How Qorezen Operates</p>
+                <h2 class="h4-head__title" id="h4-process-title" data-anim="fade-up">A structured loop <br>for <em>real-world impact.</em></h2>
+            </div>
+            <div class="h4-head__side" data-anim="fade-up">
+                <p class="h4-head__lead">Every Qorezen deployment follows a transparent four-stage intelligence loop connecting raw systems to measurable operational actions.</p>
+                <a href="contact.html" class="h4-btn">
+                    <span>Start a technical briefing</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </div>
+        <!-- Process Head End -->
+
+        <!-- Process Steps Start -->
+        <div class="h4-steps" data-h4-steps>
+            <span class="h4-steps__line" aria-hidden="true"><span data-h4-line></span></span>
+            <ol class="h4-steps__list">
+
+                <li class="h4-step" data-anim="fade-up" data-anim-delay="0.0">
+                    <span class="h4-step__no" aria-hidden="true">01</span>
+                    <h3 class="h4-step__title">Connect</h3>
+                    <p class="h4-step__text">Bring together enterprise data from disconnected ERP, MES, POS, databases, applications, and live telemetry sources.</p>
+                </li>
+
+                <li class="h4-step" data-anim="fade-up" data-anim-delay="0.1">
+                    <span class="h4-step__no" aria-hidden="true">02</span>
+                    <h3 class="h4-step__title">Understand</h3>
+                    <p class="h4-step__text">Discover business relationships, patterns, dependencies, and operational context through a unified semantic ontology.</p>
+                </li>
+
+                <li class="h4-step" data-anim="fade-up" data-anim-delay="0.2">
+                    <span class="h4-step__no" aria-hidden="true">03</span>
+                    <h3 class="h4-step__title">Predict</h3>
+                    <p class="h4-step__text">Use machine learning, predictive analytics, and counterfactual simulation models to anticipate future operational outcomes.</p>
+                </li>
+
+                <li class="h4-step" data-anim="fade-up" data-anim-delay="0.3">
+                    <span class="h4-step__no" aria-hidden="true">04</span>
+                    <h3 class="h4-step__title">Orchestrate</h3>
+                    <p class="h4-step__text">Convert intelligence into controlled workflows, human-approved recommendations, and measurable write-back actions.</p>
+                </li>
+
+            </ol>
+        </div>
+        <!-- Process Steps End -->
+
+    </div>
+</section>
+<!-- Home 4 Process End -->
+
+
+        <!-- Client reviews (rounded dark sheet) -->
+        <!-- Home 4 Voices Start -->
+<!-- Centred testimonial: one very large quote at a time with the client and a result, and a row of client buttons
+     underneath (click, or use the arrow keys). Logic is in modules/home4.js; the first quote shows without script. -->
+<section class="h4-voices h4-sheet h4-sheet--dark" id="clients" aria-labelledby="h4-voices-title">
+    <div class="container">
+
+        <!-- Voices Head Start -->
+        <div class="h4-head h4-head--center">
+            <p class="h4-kicker" data-anim="fade-up">Architectural Principles</p>
+            <h2 class="h4-head__title" id="h4-voices-title" data-anim="fade-up">Intelligence beyond <br>information.</h2>
+        </div>
+        <!-- Voices Head End -->
+
+        <div class="h4-testi" data-anim="fade-up" data-h4-tabs>
+
+            <!-- Quotes Start -->
+            <div class="h4-testi__stage">
+
+                <div class="h4-testi__panel" role="tabpanel" id="h4-quote-1" aria-labelledby="h4-tab-1" data-h4-panel>
+                    <blockquote class="h4-testi__text">&ldquo;Intelligence infrastructure must be transparent, governed, and grounded in operational reality&mdash;connecting fragmented enterprise systems into clear, auditable decisions.&rdquo;</blockquote>
+                    <div class="h4-testi__who">
+                        <img src="assets/images/testimonials/avatar-1.jpg" alt="Qorezen Core" loading="lazy">
+                        <span><strong>Qorezen Core</strong>Foundational Architecture Principle</span>
+                    </div>
+                </div>
+
+                <div class="h4-testi__panel" role="tabpanel" id="h4-quote-2" aria-labelledby="h4-tab-2" data-h4-panel hidden>
+                    <blockquote class="h4-testi__text">&ldquo;Dashboards tell you what broke yesterday. A semantic enterprise ontology shows you why it happened and lets you simulate the fix before committing capital.&rdquo;</blockquote>
+                    <div class="h4-testi__who">
+                        <img src="assets/images/team/member-6-thumb.jpg" alt="Qorezen Context" loading="lazy">
+                        <span><strong>Qorezen Context</strong>Ontology &amp; Digital Twin Principle</span>
+                    </div>
+                </div>
+
+                <div class="h4-testi__panel" role="tabpanel" id="h4-quote-3" aria-labelledby="h4-tab-3" data-h4-panel hidden>
+                    <blockquote class="h4-testi__text">&ldquo;Enterprise AI cannot operate as an unconstrained black box. Every autonomous agent must run inside explicit permissions, tool scopes, and human escalation gates.&rdquo;</blockquote>
+                    <div class="h4-testi__who">
+                        <img src="assets/images/team/member-1-thumb.jpg" alt="Qorezen Agents" loading="lazy">
+                        <span><strong>Qorezen Agents</strong>Supervised Orchestration Principle</span>
+                    </div>
+                </div>
+
+                <div class="h4-testi__panel" role="tabpanel" id="h4-quote-4" aria-labelledby="h4-tab-4" data-h4-panel hidden>
+                    <blockquote class="h4-testi__text">&ldquo;Security and governance belong in the data foundation, not bolted on afterward. Fine-grained access control and immutable lineage protect every query and write-back.&rdquo;</blockquote>
+                    <div class="h4-testi__who">
+                        <img src="assets/images/testimonials/avatar-2.jpg" alt="Qorezen Sentinel" loading="lazy">
+                        <span><strong>Qorezen Sentinel</strong>Zero-Trust Governance Principle</span>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Quotes End -->
+
+            <!-- Client Buttons Start -->
+            <div class="h4-testi__tabs" role="tablist" aria-label="Choose a client">
+                <button class="h4-tab" type="button" role="tab" id="h4-tab-1" aria-controls="h4-quote-1" aria-selected="true" data-h4-tab>
+                    <img src="assets/images/testimonials/avatar-1.jpg" alt="" loading="lazy">
+                    <span>Core</span>
+                </button>
+                <button class="h4-tab" type="button" role="tab" id="h4-tab-2" aria-controls="h4-quote-2" aria-selected="false" tabindex="-1" data-h4-tab>
+                    <img src="assets/images/team/member-6-thumb.jpg" alt="" loading="lazy">
+                    <span>Context</span>
+                </button>
+                <button class="h4-tab" type="button" role="tab" id="h4-tab-3" aria-controls="h4-quote-3" aria-selected="false" tabindex="-1" data-h4-tab>
+                    <img src="assets/images/team/member-1-thumb.jpg" alt="" loading="lazy">
+                    <span>Agents</span>
+                </button>
+                <button class="h4-tab" type="button" role="tab" id="h4-tab-4" aria-controls="h4-quote-4" aria-selected="false" tabindex="-1" data-h4-tab>
+                    <img src="assets/images/testimonials/avatar-2.jpg" alt="" loading="lazy">
+                    <span>Sentinel</span>
+                </button>
+            </div>
+            <!-- Client Buttons End -->
+
+        </div>
+    </div>
+</section>
+<!-- Home 4 Voices End -->
+
+
+                <!-- Journal: latest articles (white rounded sheet) -->
+        <!-- Home 4 Journal Start -->
+<!-- Three latest articles from the blog on a white rounded sheet, with a link to all of them. -->
+<section class="h4-journal h4-sheet h4-sheet--white h4-light" id="journal" aria-labelledby="h4-journal-title">
+    <div class="container">
+
+        <div class="h4-head h4-head--split">
+            <div class="h4-head__main">
+                <p class="h4-kicker" data-anim="fade-up">Insights &amp; Research</p>
+                <h2 class="h4-head__title" id="h4-journal-title" data-anim="fade-up">Technical perspectives <br>from <em>Qorezen Research.</em></h2>
+            </div>
+            <div class="h4-head__side" data-anim="fade-up">
+                <p class="h4-head__lead">Architecture briefs on enterprise ontologies, supervised multi-agent systems, and zero-trust AI governance.</p>
+                <a href="insights.html" class="h4-btn h4-btn--ghost"><span>All perspectives</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+        </div>
+
+        <ul class="h4-journal__grid" data-anim="fade-up" data-anim-stagger="0.1" data-anim-target="li">
+            <li class="h4-post">
+                <a class="h4-post__link" href="insights-details.html">
+                    <figure class="h4-post__media"><img src="assets/images/editorial/ed-44.webp" srcset="assets/images/editorial/ed-44-sm.webp 640w, assets/images/editorial/ed-44.webp 1280w" sizes="(max-width: 768px) 100vw, 33vw" alt="" loading="lazy"></figure>
+                    <p class="h4-post__meta"><span>Ontology</span><span>7 min read</span></p>
+                    <h3 class="h4-post__title">Why Enterprise Ontologies Outperform Fragmented Dashboards</h3>
+                    <p class="h4-post__text">Turning disconnected ERP tables into a living semantic graph for real-time operational clarity.</p>
+                </a>
+            </li>
+            <li class="h4-post">
+                <a class="h4-post__link" href="insights-details.html">
+                    <figure class="h4-post__media"><img src="assets/images/editorial/ed-21.webp" srcset="assets/images/editorial/ed-21-sm.webp 640w, assets/images/editorial/ed-21.webp 1280w" sizes="(max-width: 768px) 100vw, 33vw" alt="" loading="lazy"></figure>
+                    <p class="h4-post__meta"><span>Orchestration</span><span>6 min read</span></p>
+                    <h3 class="h4-post__title">Designing Supervised Multi-Agent Workflows for Complex Operations</h3>
+                    <p class="h4-post__text">How bounded tool scopes and human-in-the-loop gates make autonomous agents enterprise-ready.</p>
+                </a>
+            </li>
+            <li class="h4-post">
+                <a class="h4-post__link" href="insights-details.html">
+                    <figure class="h4-post__media"><img src="assets/images/editorial/ed-40.webp" srcset="assets/images/editorial/ed-40-sm.webp 640w, assets/images/editorial/ed-40.webp 1280w" sizes="(max-width: 768px) 100vw, 33vw" alt="" loading="lazy"></figure>
+                    <p class="h4-post__meta"><span>Governance</span><span>8 min read</span></p>
+                    <h3 class="h4-post__title">Zero-Trust Governance &amp; Data Lineage in Applied Enterprise AI</h3>
+                    <p class="h4-post__text">Enforcing row-level permissions and immutable audit trails across every model inference.</p>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+</section>
+<!-- Home 4 Journal End -->
+
+
+        <!-- FAQ (shared with the other pages) on a flat page-coloured band -->
+        <div class="h4-sheet h4-sheet--page h4-sheet--flat h4-faq-sheet">
+            <!-- FAQ Start -->
+<section class="faq faq--editorial" data-faq data-faq-mode="single">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-lg-5">
+                <div class="faq-intro">
+                    <div class="section-title section-title--1">
+                        <div class="section-title__content" data-anim="fade-up">
+                            <span>+</span>
+                            <span class="section-title__label">FAQ</span>
+                        </div>
+                    </div>
+
+                    <h2 class="faq-heading" data-anim="lines">Architecture &amp; deployment clarity.</h2>
+                    <p class="faq-lead" data-anim="fade-up">Key questions enterprise engineering and operations leaders ask before scoping Qorezen Core.</p>
+
+                    <a href="contact.html" class="link link--sm" data-anim="fade-up">
+                        <span class="bttn-text">Have another question?</span>
+                        <span class="bttn-arrow" aria-hidden="true">
+                            <svg width="26" height="30" viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.0359 3.8754 12.322 2.58932a1.38 1.38 0 0 1 1.9639 0l11.2619 11.2561a1.39 1.39 0 0 1 0 1.9639L14.2859 27.0711a1.38 1.38 0 0 1-1.9639 0l-1.2861-1.286a1.39 1.39 0 0 1 .0232-1.9871l6.9807-6.6505H1.39035A1.39035 1.39035 0 0 1 0 15.7571v-1.8538a1.39035 1.39035 0 0 1 1.39035-1.3903H18.0398l-6.9807-6.65055a1.39 1.39 0 0 1-.0232-1.98705Z" fill="currentColor" />
+                            </svg>
+                        </span>
                     </a>
                 </div>
             </div>
-        </footer>
-    </main>
 
-    <!-- Right Click Protection Block -->
-       <div class="bringer-rcp-wrap">
-        <div class="bringer-rcp-overlay"></div>
-        <div class="bringer-rcp-container">
-            <h2>The context menu is not allowed on this page.</h2>
+            <div class="col-12 col-lg-7">
+                <div class="faq-list" data-faq-list data-anim="fade-up" data-anim-stagger="0.12" data-anim-duration="0.9" data-anim-target=".faq-item">
+                    <!-- FAQ Item 01 Start -->
+                    <details class="faq-item" open>
+                        <summary><span class="faq-number">01</span><span class="faq-question">How does Qorezen connect to legacy ERP and operational systems?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><div class="faq-answer__inner"><p>Qorezen Connect integrates with existing ERP, MES, WMS, POS, and cloud data warehouses using non-disruptive batch sync and low-latency event streaming—preserving full source-to-consumption lineage.</p></div></div>
+                    </details>
+                    <!-- FAQ Item 01 End -->
+                    <!-- FAQ Item 02 Start -->
+                    <details class="faq-item">
+                        <summary><span class="faq-number">02</span><span class="faq-question">How does Qorezen prevent AI hallucinations on operational data?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><div class="faq-answer__inner"><p>Qorezen Intelligence grounds every reasoning model directly in Qorezen Context—your verified enterprise ontology—and validates outputs against deterministic business rules before surfacing recommendations.</p></div></div>
+                    </details>
+                    <!-- FAQ Item 02 End -->
+                    <!-- FAQ Item 03 Start -->
+                    <details class="faq-item">
+                        <summary><span class="faq-number">03</span><span class="faq-question">What deployment topologies and data residency options are supported?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><div class="faq-answer__inner"><p>Qorezen Core supports private cloud, hybrid, and on-premise deployments. Qorezen Sentinel enforces strict encryption, data residency boundaries, and granular row, column, and object-level permissions.</p></div></div>
+                    </details>
+                    <!-- FAQ Item 03 End -->
+                    <!-- FAQ Item 04 Start -->
+                    <details class="faq-item">
+                        <summary><span class="faq-number">04</span><span class="faq-question">How do Qorezen Agents handle high-stakes operational decisions?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><div class="faq-answer__inner"><p>Every agent operates within explicit tool scopes and approval thresholds. Routine triage can run autonomously while ambiguous or high-impact decisions escalate to human operators with full supporting evidence.</p></div></div>
+                    </details>
+                    <!-- FAQ Item 04 End -->
+                    <!-- FAQ Item 05 Start -->
+                    <details class="faq-item">
+                        <summary><span class="faq-number">05</span><span class="faq-question">Can we start with a focused vertical pilot before full rollout?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><div class="faq-answer__inner"><p>Yes. Most organisations begin with a 4&ndash;8 week architecture pilot targeting one operational bottleneck—such as demand forecasting, plant downtime, or multi-unit inventory—before expanding across sites.</p></div></div>
+                    </details>
+                    <!-- FAQ Item 05 End -->
+                </div>
+            </div>
         </div>
-    </div> 
+    </div>
+</section>
+<!-- FAQ End -->
 
-    <!-- Dynamic Backlight -->
-    <div class="bringer-backlight"></div>
+        </div>
 
-    <!-- JS Scripts -->
-    <script src="js/lib/jquery.min.js"></script>
-    <script src="js/lib/libs.js"></script>
-    <script src="js/contact_form.js"></script>
-    <script src="js/st-core.js"></script>
-    <script src="js/classes.js"></script>
-    <script src="js/main.js"></script>
+        <!-- Start Project (shared with the other pages) -->
+        <!-- Start Project Start -->
+<section class="start-project" id="start-project" aria-labelledby="start-project-title">
+    <div class="container">
+        <div class="start-project__inner">
+            <p class="start-project__eyebrow" data-anim="fade-up">Next step</p>
+            <h2 id="start-project-title" data-anim="lines">Build your intelligence <br>with Qorezen.</h2>
+            <a href="contact.html" class="cta cta--light" data-anim="fade-up" data-anim-delay="0.2">
+                <span>Start a conversation</span>
+                <span class="cta__icon" aria-hidden="true">
+                    <svg viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.0359 3.8754 12.322 2.58932a1.38 1.38 0 0 1 1.9639 0l11.2619 11.2561a1.39 1.39 0 0 1 0 1.9639L14.2859 27.0711a1.38 1.38 0 0 1-1.9639 0l-1.2861-1.286a1.39 1.39 0 0 1 .0232-1.9871l6.9807-6.6505H1.39035A1.39035 1.39035 0 0 1 0 15.7571v-1.8538a1.39035 1.39035 0 0 1 1.39035-1.3903H18.0398l-6.9807-6.65055a1.39 1.39 0 0 1-.0232-1.98705Z" fill="currentColor" />
+                    </svg>
+                </span>
+            </a>
+            <p class="start-project__note" data-anim="fade-up" data-anim-delay="0.3">Your organisation has data. Let&rsquo;s build its intelligence.</p>
+        </div>
+    </div>
+</section>
+<!-- Start Project End -->
+
+
+    </main>
+    <!-- Main Content End -->
+
+    <!-- Footer -->
+    <!-- Footer Start -->
+<footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+        <div class="site-footer__top" data-anim="fade-up" data-anim-stagger="0.12" data-anim-start="top 92%">
+            <!-- Footer Brand Start -->
+            <div class="site-footer__brand">
+                <a class="site-footer__logo" href="index.html" aria-label="Qorezen home"><img src="assets/images/logo/qran-light.svg" alt="Qorezen"></a>
+                <p>Applied enterprise intelligence infrastructure connecting complex systems into governed decisions.</p>
+            </div>
+            <!-- Footer Brand End -->
+
+            <!-- Footer Column 01 Start -->
+            <nav class="site-footer__nav" aria-label="Platform">
+                <h3>Platform</h3>
+                <a href="platform/core.html">Qorezen Core</a>
+                <a href="platform/connect.html">Connect &amp; Context</a>
+                <a href="platform/intelligence.html">Intelligence &amp; Agents</a>
+                <a href="platform/sentinel.html">Qorezen Sentinel</a>
+            </nav>
+            <!-- Footer Column 01 End -->
+
+            <!-- Footer Column 02 Start -->
+            <nav class="site-footer__nav" aria-label="Company">
+                <h3>Company</h3>
+                <a href="who-we-are.html">Who We Are</a>
+                <a href="research.html">Research</a>
+                <a href="insights.html">Insights</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <!-- Footer Column 02 End -->
+
+            <!-- Footer Column 03 Start -->
+            <nav class="site-footer__nav" aria-label="Contact">
+                <h3>Contact</h3>
+                <a href="mailto:business@qorezen.in">business@qorezen.in</a>
+                <a href="tel:+918779620308">+91&nbsp;87796&nbsp;20308</a>
+                <span>Mumbai, Maharashtra, India</span>
+            </nav>
+            <!-- Footer Column 03 End -->
+
+            <!-- Footer Column 04 Start -->
+            <nav class="site-footer__nav" aria-label="Products">
+                <h3>Products</h3>
+                <a href="products/mirage.html">Mirage</a>
+                <a href="products/nexus.html">Nexus</a>
+                <a href="products/forge.html">Forge</a>
+                <a href="products/atlas.html">Atlas</a>
+                <a href="products/pulse.html">Pulse</a>
+            </nav>
+            <!-- Footer Column 04 End -->
+        </div>
+
+        <!-- Footer Bottom Bar Start -->
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 Qorezen Technologies. All rights reserved.</span>
+            <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+        <!-- Footer Bottom Bar End -->
+    </div>
+
+    <p class="site-footer__giant" aria-hidden="true" data-text="QOREZEN" data-anim="fade-up" data-anim-duration="1.4" data-anim-start="top 100%"></p>
+</footer>
+<!-- Footer End -->
+
+
+    <!-- Scripts: vendors first, then the compiled theme bundle -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/ukiyo.min.js"></script>
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/main.min.js"></script>
 </body>
 
 </html>

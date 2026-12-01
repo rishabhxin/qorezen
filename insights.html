@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head Start -->
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insights & Technical Perspectives — Qorezen</title>
+    <meta name="description" content="Technical perspectives from Qorezen Research on enterprise ontologies, multi-agent orchestration, counterfactual simulation, and zero-trust AI governance.">
+    <meta name="theme-color" content="#050505">
+
+    <!-- Canonical & Social: replace https://www.example.com/ with your domain -->
+    <link rel="canonical" href="https://qorezen.in/insights.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Qorezen">
+    <meta property="og:title" content="Insights & Technical Perspectives — Qorezen">
+    <meta property="og:description" content="Technical perspectives from Qorezen Research on enterprise ontologies, multi-agent orchestration, counterfactual simulation, and zero-trust AI governance.">
+    <meta property="og:url" content="https://qorezen.in/insights.html">
+    <meta property="og:image" content="https://qorezen.in/assets/images/hero-two.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Insights & Technical Perspectives — Qorezen">
+    <meta name="twitter:description" content="Technical perspectives from Qorezen Research on enterprise ontologies, multi-agent orchestration, counterfactual simulation, and zero-trust AI governance.">
+    <meta name="twitter:image" content="https://qorezen.in/assets/images/hero-two.png">
+
+    <!-- Favicon: SVG for modern browsers, PNG and ICO fallbacks, Apple touch icon for iOS -->
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+    <!-- Fonts: Inter, Poppins and Intel One Mono are in assets/fonts (declared in the theme CSS) -->
+    <link rel="preload" href="assets/fonts/inter-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Vendor CSS (Swiper only on pages with the testimonials slider) -->
+    
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Theme CSS (readable version: assets/css/style.css) -->
+    <link rel="stylesheet" href="assets/css/style.min.css">
+    <!-- Optional section variants: add "variants": true to this include to load their styles (see src/assets/scss/variants.scss) -->
+    
+
+    <!-- Page transition: keeps the dark curtain up while a page opened from another page loads -->
+    <script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("qran-leaving"))document.documentElement.classList.add("is-entering")}catch(e){}</script>
+
+</head>
+<!-- Head End -->
+
+
+<body id="top">
+
+    <!-- Skip Link Start -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Skip Link End -->
+
+    <!-- Page Loader -->
+    <!-- Page Loader Start -->
+<div id="loader" class="loader" role="status">
+    <span class="visually-hidden">Loading</span>
+    <div class="loader-wrapper">
+        <div class="loader-content">
+            <div>
+                <p class="loader-percent" aria-hidden="true"><span id="percent" class="percent">0</span>%</p>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Page Loader End -->
+
+
+    <!-- Header & Menu -->
+    <!-- Header Start -->
+<!-- Header Bar Start -->
+<header class="header" data-init="true">
+    <div class="container-fluid">
+        <div class="header__bar">
+            <div class="header__row">
+
+                <a href="index.html" class="header__logo" aria-label="Qorezen home"><img src="assets/images/q web logo w.png" alt="Qorezen" width="150" height="35"></a>
+
+                <div class="header__right">
+                    <a href="contact.html" class="cta cta--light header__cta">
+                        <span>Get in touch</span>
+                        <span class="cta__icon" aria-hidden="true">
+                            <svg viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.0359 3.8754 12.322 2.58932a1.38 1.38 0 0 1 1.9639 0l11.2619 11.2561a1.39 1.39 0 0 1 0 1.9639L14.2859 27.0711a1.38 1.38 0 0 1-1.9639 0l-1.2861-1.286a1.39 1.39 0 0 1 .0232-1.9871l6.9807-6.6505H1.39035A1.39035 1.39035 0 0 1 0 15.7571v-1.8538a1.39035 1.39035 0 0 1 1.39035-1.3903H18.0398l-6.9807-6.65055a1.39 1.39 0 0 1-.0232-1.98705Z" fill="currentColor" />
+                            </svg>
+                        </span>
+                    </a>
+                    <button type="button" class="nav-toggle" data-menu-toggle aria-haspopup="true" aria-expanded="false"
+                        aria-controls="nav-overlay">
+                        <span class="nav-toggle__label">Menu</span>
+                        <span class="nav-toggle__box" aria-hidden="true">
+                            <span class="nav-toggle__line"></span>
+                            <span class="nav-toggle__line"></span>
+                        </span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+<!-- Header Bar End -->
+
+<!-- Full-screen Menu Start -->
+<div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay__bg" data-menu-bg></div>
+    <div class="nav-overlay__inner">
+        <div class="container-fluid">
+
+            <div class="nav-overlay__top">
+                <span class="nav-overlay__brand" aria-hidden="true"><img src="assets/images/logo/qran-dark.svg" alt="Qorezen"></span>
+                <button type="button" class="nav-overlay__close" data-menu-close aria-label="Close menu">
+                    <span class="nav-toggle__label">Close</span>
+                    <span class="nav-overlay__close-box" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true" focusable="false">
+                            <path d="M1 1l14 14M15 1 1 15" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round"></path>
+                        </svg>
+                    </span>
+                </button>
+            </div>
+
+            <div class="nav-overlay__body">
+
+                <nav class="nav-overlay__nav" aria-label="Primary">
+                    <ul class="nav-list">
+
+                        <!-- Menu Item 01 Start -->
+                        <li class="nav-list__item">
+                            <a href="index.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">01</span>
+                                <span class="nav-list__text" data-menu-split><span>Home</span></span>
+                            </a>
+                        </li>
+                        <!-- Menu Item 01 End -->
+
+                        <!-- Menu Item 02 Start -->
+                        <li class="nav-list__item nav-list__item--dropdown">
+                            <button type="button" class="nav-list__link nav-list__toggle" aria-expanded="false"
+                                aria-controls="nav-submenu-platform">
+                                <span class="nav-list__index">02</span>
+                                <span class="nav-list__text" data-menu-split><span>Platform</span></span>
+                                <svg class="nav-list__chevron" width="16" height="10" viewBox="0 0 16 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                    <path d="M1 1.5 8 8.5l7-7" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+
+                            <ul class="nav-sub" id="nav-submenu-platform">
+                                <li><a href="platform/core.html" data-menu-link>Qorezen Core</a></li>
+                                <li><a href="platform/connect.html" data-menu-link>Qorezen Connect</a></li>
+                                <li><a href="platform/context.html" data-menu-link>Qorezen Context</a></li>
+                                <li><a href="platform/intelligence.html" data-menu-link>Qorezen Intelligence</a></li>
+                                <li><a href="platform/insight.html" data-menu-link>Qorezen Insight</a></li>
+                                <li><a href="platform/simulation.html" data-menu-link>Qorezen Simulation</a></li>
+                                <li><a href="platform/agents.html" data-menu-link>Qorezen Agents</a></li>
+                                <li><a href="platform/actions.html" data-menu-link>Qorezen Actions</a></li>
+                                <li><a href="platform/sentinel.html" data-menu-link>Qorezen Sentinel</a></li>
+                            </ul>
+                        </li>
+                        <!-- Menu Item 02 End -->
+
+                        <!-- Menu Item 03 Start -->
+                        <li class="nav-list__item nav-list__item--dropdown">
+                            <button type="button" class="nav-list__link nav-list__toggle" aria-expanded="false"
+                                aria-controls="nav-submenu-products">
+                                <span class="nav-list__index">03</span>
+                                <span class="nav-list__text" data-menu-split><span>Products</span></span>
+                                <svg class="nav-list__chevron" width="16" height="10" viewBox="0 0 16 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                    <path d="M1 1.5 8 8.5l7-7" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+
+                            <ul class="nav-sub" id="nav-submenu-products">
+                                <li><a href="products/mirage.html" data-menu-link>Mirage &mdash; Hospitality</a></li>
+                                <li><a href="products/nexus.html" data-menu-link>Nexus &mdash; Enterprise</a></li>
+                                <li><a href="products/forge.html" data-menu-link>Forge &mdash; Manufacturing</a></li>
+                                <li><a href="products/atlas.html" data-menu-link>Atlas &mdash; Supply Chain</a></li>
+                                <li><a href="products/pulse.html" data-menu-link>Pulse &mdash; Healthcare</a></li>
+                            </ul>
+                        </li>
+                        <!-- Menu Item 03 End -->
+
+                        <!-- Menu Item 04 Start -->
+                        <li class="nav-list__item nav-list__item--dropdown">
+                            <button type="button" class="nav-list__link nav-list__toggle" aria-expanded="false"
+                                aria-controls="nav-submenu-research">
+                                <span class="nav-list__index">04</span>
+                                <span class="nav-list__text" data-menu-split><span>Research &amp; Insights</span></span>
+                                <svg class="nav-list__chevron" width="16" height="10" viewBox="0 0 16 10" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                    <path d="M1 1.5 8 8.5l7-7" stroke="currentColor" stroke-width="1.6"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+
+                            <ul class="nav-sub" id="nav-submenu-research">
+                                <li><a href="research.html" data-menu-link>Applied Research</a></li>
+                                <li><a href="insights.html" data-menu-link>Technical Perspectives</a></li>
+                                <li><a href="insights-details.html" data-menu-link>Featured Architecture Brief</a></li>
+                            </ul>
+                        </li>
+                        <!-- Menu Item 04 End -->
+
+                        <!-- Menu Item 05 Start -->
+                        <li class="nav-list__item">
+                            <a href="who-we-are.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">05</span>
+                                <span class="nav-list__text" data-menu-split><span>Who We Are</span></span>
+                            </a>
+                        </li>
+                        <!-- Menu Item 05 End -->
+
+                        <!-- Menu Item 06 Start -->
+                        <li class="nav-list__item">
+                            <a href="contact.html" class="nav-list__link" data-menu-link>
+                                <span class="nav-list__index">06</span>
+                                <span class="nav-list__text" data-menu-split><span>Contact</span></span>
+                            </a>
+                        </li>
+                        <!-- Menu Item 06 End -->
+
+                    </ul>
+                </nav>
+
+                <!-- Menu Aside Start -->
+                <aside class="nav-overlay__aside" aria-label="Qorezen">
+                    <span class="nav-overlay__aside-mark" aria-hidden="true">q.</span>
+                    <p class="nav-overlay__aside-label">Applied Enterprise Intelligence</p>
+                    <p class="nav-overlay__aside-copy">Connect. Understand.<br>Predict. Orchestrate.</p>
+                </aside>
+                <!-- Menu Aside End -->
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Full-screen Menu End -->
+<!-- Header End -->
+
+
+    <!-- Main Content Start -->
+    <main id="main">
+
+        <!-- Page Hero -->
+        <!-- Page Hero Start -->
+<!-- Shared by every inner page. Include parameters: label, count, title, lead -->
+<section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+
+        <!-- Page Hero Bar Start -->
+        <div class="sec-head">
+
+            <!-- Breadcrumb Start -->
+            <nav class="page-hero__crumbs" aria-label="Breadcrumb" data-anim="fade-up">
+                <ol>
+                    <li><a href="index.html">Home</a></li>
+                    <li aria-current="page">Insights</li>
+                </ol>
+            </nav>
+            <!-- Breadcrumb End -->
+
+            <span class="sec-count" data-anim="fade-up">Qorezen Research / Technical Perspectives</span>
+        </div>
+        <!-- Page Hero Bar End -->
+
+        <!-- Page Hero Body Start -->
+        <div class="page-hero__body">
+            <h1 class="page-hero__title" id="page-title" data-anim="lines">Insights &amp; technical perspectives.</h1>
+            <p class="page-hero__lead" data-anim="fade-up" data-anim-delay="0.1">Architecture briefs on enterprise ontologies, supervised multi-agent orchestration, and zero-trust AI governance.</p>
+        </div>
+        <!-- Page Hero Body End -->
+
+    </div>
+</section>
+<!-- Page Hero End -->
+
+
+        <!-- Blog -->
+        <!-- Blog Start -->
+<!-- Journal: one featured article, a category filter (works with modules/portfolio-filter.js) and a grid of posts. Add data-category to a post and a matching data-filter button. -->
+<section class="blog" id="blog" aria-label="Articles" data-portfolio>
+    <div class="container">
+
+        <!-- Blog Featured Start -->
+        <article class="blog-featured" data-anim="fade-up">
+            <a class="blog-featured__media" href="insights-details.html" tabindex="-1" aria-hidden="true">
+                <img src="assets/images/editorial/ed-45.webp" srcset="assets/images/editorial/ed-45-sm.webp 640w, assets/images/editorial/ed-45.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                <span class="blog-featured__tag">Featured</span>
+            </a>
+            <div class="blog-featured__body">
+                <div class="blog-meta"><span>Ontology</span><span>03 Jul 2026</span><span>7 min read</span></div>
+                <h2 class="blog-featured__title"><a href="insights-details.html">Why Enterprise Ontologies Outperform Fragmented Dashboards</a></h2>
+                <p class="blog-featured__text">Why static BI reports fail complex multi-site operations—and how a living semantic graph connects ERP records, telemetry, and governed actions.</p>
+                <div class="blog-author">
+                    <img class="blog-author__img" src="assets/images/team/member-2-thumb.jpg" alt="" loading="lazy">
+                    <p><strong>Qorezen Research Team</strong><span>Ontology &amp; Systems Architecture</span></p>
+                </div>
+            </div>
+        </article>
+        <!-- Blog Featured End -->
+
+        <!-- Blog Filters Start -->
+        <div class="blog__bar">
+            <div class="blog__filters" role="group" aria-label="Filter articles by category" data-filters>
+                <button type="button" class="blog__filter is-active" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="blog__filter" data-filter="design" aria-pressed="false">Ontology</button>
+                <button type="button" class="blog__filter" data-filter="development" aria-pressed="false">Systems</button>
+                <button type="button" class="blog__filter" data-filter="branding" aria-pressed="false">Agents</button>
+                <button type="button" class="blog__filter" data-filter="studio" aria-pressed="false">Governance</button>
+            </div>
+        </div>
+        <!-- Blog Filters End -->
+
+        <!-- Blog Grid Start -->
+        <ul class="blog__grid" data-portfolio-grid data-anim="fade-up" data-anim-stagger="0.1" data-anim-target=".post">
+
+            <!-- Post 01 Start -->
+            <li class="post" data-category="design">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-44.webp" srcset="assets/images/editorial/ed-44-sm.webp 640w, assets/images/editorial/ed-44.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Ontology</span><span>17 Jul 2026</span></div>
+                    <h3 class="post__title">Entity Resolution Across Disconnected ERP and Telemetry Systems</h3>
+                    <p class="post__text">Reconciling conflicting identifiers across warehouses, plants, and finance into one canonical enterprise object graph.</p>
+                    <div class="post__foot"><span>6 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 01 End -->
+
+            <!-- Post 02 Start -->
+            <li class="post" data-category="development">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-41.webp" srcset="assets/images/editorial/ed-41-sm.webp 640w, assets/images/editorial/ed-41.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Systems</span><span>15 Jul 2026</span></div>
+                    <h3 class="post__title">From Predictive Signals to Closed-Loop Operational Actions</h3>
+                    <p class="post__text">Eliminating manual copy-paste handoffs by writing validated, multi-tier approved decisions directly back to source systems.</p>
+                    <div class="post__foot"><span>7 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 02 End -->
+
+            <!-- Post 03 Start -->
+            <li class="post" data-category="branding">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-21.webp" srcset="assets/images/editorial/ed-21-sm.webp 640w, assets/images/editorial/ed-21.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Agents</span><span>08 Jul 2026</span></div>
+                    <h3 class="post__title">Designing Supervised Multi-Agent Workflows for Complex Operations</h3>
+                    <p class="post__text">Restricting autonomous agents to explicit tool scopes, permission boundaries, and human escalation gates.</p>
+                    <div class="post__foot"><span>8 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 03 End -->
+
+            <!-- Post 04 Start -->
+            <li class="post" data-category="studio">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-40.webp" srcset="assets/images/editorial/ed-40-sm.webp 640w, assets/images/editorial/ed-40.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Governance</span><span>12 Jul 2026</span></div>
+                    <h3 class="post__title">Zero-Trust Governance &amp; Data Lineage in Applied Enterprise AI</h3>
+                    <p class="post__text">Enforcing row, column, and object-level access controls with immutable audit logs across every query and inference.</p>
+                    <div class="post__foot"><span>7 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 04 End -->
+
+            <!-- Post 05 Start -->
+            <li class="post" data-category="design">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-42.webp" srcset="assets/images/editorial/ed-42-sm.webp 640w, assets/images/editorial/ed-42.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Ontology</span><span>28 Jun 2026</span></div>
+                    <h3 class="post__title">Counterfactual Simulation for High-Stakes Supply Chain Decisions</h3>
+                    <p class="post__text">Modelling supplier delays, capacity bottlenecks, and safety-stock trade-offs against live operational state.</p>
+                    <div class="post__foot"><span>6 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 05 End -->
+
+            <!-- Post 06 Start -->
+            <li class="post" data-category="development">
+                <a class="post__link" href="insights-details.html">
+                    <figure class="post__media">
+                        <img src="assets/images/editorial/ed-37.webp" srcset="assets/images/editorial/ed-37-sm.webp 640w, assets/images/editorial/ed-37.webp 1280w" sizes="(max-width: 768px) 100vw, 50vw" alt="" loading="lazy">
+                    </figure>
+                    <div class="post__meta"><span>Systems</span><span>19 Jun 2026</span></div>
+                    <h3 class="post__title">Architecting Low-Latency Data Pipelines for Industrial Operations</h3>
+                    <p class="post__text">Combining high-throughput batch sync with real-time event streaming without disrupting legacy production workloads.</p>
+                    <div class="post__foot"><span>6 min read</span><span class="post__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
+                </a>
+            </li>
+            <!-- Post 06 End -->
+
+        </ul>
+        <!-- Blog Grid End -->
+
+        <!-- Blog Pager Start -->
+        <nav class="blog__pager" aria-label="Pagination">
+            <a class="blog__page is-disabled" aria-disabled="true">Previous</a>
+            <a class="blog__page is-current" href="insights.html" aria-current="page">01</a>
+            <a class="blog__page" href="insights.html">02</a>
+            <a class="blog__page" href="insights.html">03</a>
+            <a class="blog__page" href="insights.html">Next</a>
+        </nav>
+        <!-- Blog Pager End -->
+
+    </div>
+</section>
+<!-- Blog End -->
+
+
+        <!-- Start Project -->
+        <!-- Start Project Start -->
+<section class="start-project" id="start-project" aria-labelledby="start-project-title">
+    <div class="container">
+        <div class="start-project__inner">
+            <p class="start-project__eyebrow" data-anim="fade-up">Next step</p>
+            <h2 id="start-project-title" data-anim="lines">Build your intelligence <br>with Qorezen.</h2>
+            <a href="contact.html" class="cta cta--light" data-anim="fade-up" data-anim-delay="0.2">
+                <span>Start a conversation</span>
+                <span class="cta__icon" aria-hidden="true">
+                    <svg viewBox="0 0 26 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.0359 3.8754 12.322 2.58932a1.38 1.38 0 0 1 1.9639 0l11.2619 11.2561a1.39 1.39 0 0 1 0 1.9639L14.2859 27.0711a1.38 1.38 0 0 1-1.9639 0l-1.2861-1.286a1.39 1.39 0 0 1 .0232-1.9871l6.9807-6.6505H1.39035A1.39035 1.39035 0 0 1 0 15.7571v-1.8538a1.39035 1.39035 0 0 1 1.39035-1.3903H18.0398l-6.9807-6.65055a1.39 1.39 0 0 1-.0232-1.98705Z" fill="currentColor" />
+                    </svg>
+                </span>
+            </a>
+            <p class="start-project__note" data-anim="fade-up" data-anim-delay="0.3">Discuss enterprise intelligence architecture and applied AI deployments with our engineering team.</p>
+        </div>
+    </div>
+</section>
+<!-- Start Project End -->
+
+
+    </main>
+    <!-- Main Content End -->
+
+    <!-- Footer -->
+    <!-- Footer Start -->
+<footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+        <div class="site-footer__top" data-anim="fade-up" data-anim-stagger="0.12" data-anim-start="top 92%">
+            <!-- Footer Brand Start -->
+            <div class="site-footer__brand">
+                <a class="site-footer__logo" href="index.html" aria-label="Qorezen home"><img src="assets/images/logo/qran-light.svg" alt="Qorezen"></a>
+                <p>Applied enterprise intelligence infrastructure connecting complex systems into governed decisions.</p>
+            </div>
+            <!-- Footer Brand End -->
+
+            <!-- Footer Column 01 Start -->
+            <nav class="site-footer__nav" aria-label="Platform">
+                <h3>Platform</h3>
+                <a href="platform/core.html">Qorezen Core</a>
+                <a href="platform/connect.html">Connect &amp; Context</a>
+                <a href="platform/intelligence.html">Intelligence &amp; Agents</a>
+                <a href="platform/sentinel.html">Qorezen Sentinel</a>
+            </nav>
+            <!-- Footer Column 01 End -->
+
+            <!-- Footer Column 02 Start -->
+            <nav class="site-footer__nav" aria-label="Company">
+                <h3>Company</h3>
+                <a href="who-we-are.html">Who We Are</a>
+                <a href="research.html">Research</a>
+                <a href="insights.html">Insights</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <!-- Footer Column 02 End -->
+
+            <!-- Footer Column 03 Start -->
+            <nav class="site-footer__nav" aria-label="Contact">
+                <h3>Contact</h3>
+                <a href="mailto:business@qorezen.in">business@qorezen.in</a>
+                <a href="tel:+918779620308">+91&nbsp;87796&nbsp;20308</a>
+                <span>Mumbai, Maharashtra, India</span>
+            </nav>
+            <!-- Footer Column 03 End -->
+
+            <!-- Footer Column 04 Start -->
+            <nav class="site-footer__nav" aria-label="Products">
+                <h3>Products</h3>
+                <a href="products/mirage.html">Mirage</a>
+                <a href="products/nexus.html">Nexus</a>
+                <a href="products/forge.html">Forge</a>
+                <a href="products/atlas.html">Atlas</a>
+                <a href="products/pulse.html">Pulse</a>
+            </nav>
+            <!-- Footer Column 04 End -->
+        </div>
+
+        <!-- Footer Bottom Bar Start -->
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 Qorezen Technologies. All rights reserved.</span>
+            <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+        <!-- Footer Bottom Bar End -->
+    </div>
+
+    <p class="site-footer__giant" aria-hidden="true" data-text="QOREZEN" data-anim="fade-up" data-anim-duration="1.4" data-anim-start="top 100%"></p>
+</footer>
+<!-- Footer End -->
+
+
+    <!-- Scripts: vendors first, then the compiled theme bundle -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/ukiyo.min.js"></script>
+    <script src="assets/js/lenis.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/main.min.js"></script>
+</body>
+
+</html>
