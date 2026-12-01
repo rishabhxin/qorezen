@@ -1201,7 +1201,7 @@ html.menu-is-open {
 .nav-overlay__brand img {
   display: block;
   width: auto;
-  height: 36px;
+  height: 50px;
 }
 .nav-overlay__close {
   flex: none;
