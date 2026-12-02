@@ -17173,3 +17173,135 @@ html.lenis body {
   width: 1800px;
   height: 1100px;
 }
+
+
+/* =========================================================
+   MOBILE HEADER ALIGNMENT FIX
+   Keeps the logo, CTA and menu on one centred horizontal row.
+   ========================================================= */
+@media (max-width: 767.98px) {
+  .header {
+    left: 0;
+    right: 0;
+    width: 100%;
+  }
+
+  .header__bar {
+    width: 100%;
+    min-height: 64px;
+    padding-inline: clamp(12px, 3.5vw, 24px);
+  }
+
+  .header__row {
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .header__logo {
+    flex: 0 1 auto;
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .header__logo img {
+    display: block;
+    width: clamp(64px, 11vw, 88px);
+    height: auto;
+    max-height: 42px;
+    object-fit: contain;
+  }
+
+  .header__right {
+    flex: 0 0 auto;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(6px, 1.5vw, 10px);
+  }
+
+  .header__cta,
+  .nav-toggle {
+    min-height: 40px;
+    height: 40px;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .header__cta {
+    gap: 8px;
+    padding: 4px 4px 4px 12px;
+    font-size: 12px;
+    line-height: 1;
+  }
+
+  .header__cta .cta__icon,
+  .nav-toggle__box {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+  }
+
+  .nav-toggle {
+    gap: 8px;
+    padding: 4px 5px 4px 10px;
+    line-height: 1;
+  }
+
+  .nav-toggle__label {
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .nav-toggle__line {
+    left: 7px;
+    width: 16px;
+  }
+}
+
+/* Extra-tight phones: preserve the menu label and use the CTA icon. */
+@media (max-width: 374px) {
+  .header__bar {
+    padding-inline: 10px;
+  }
+
+  .header__row {
+    gap: 6px;
+  }
+
+  .header__logo img {
+    width: 58px;
+    max-height: 38px;
+  }
+
+  .header__right {
+    gap: 6px;
+  }
+
+  .header__cta {
+    width: 40px;
+    min-width: 40px;
+    padding: 4px;
+  }
+
+  .header__cta > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .nav-toggle {
+    gap: 6px;
+    padding-inline: 8px 4px;
+  }
+}
